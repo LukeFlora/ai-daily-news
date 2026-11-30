@@ -1,193 +1,253 @@
 {
-  "date": "2026年11月27日 · 星期五",
+  "date": "2026年11月30日 · 星期一",
   "items": [
     {
-      "id": "x-sama-12",
-      "title": "Sam Altman 在感恩节前夕分享了对团队与家庭的深情告白",
-      "brief": "【为何关注】Altman 的推文揭示了 OpenAI 内部驱动创新的核心文化——即对“不可能之事”的执着追求。对于从业者而言，这提醒我们，在技术前沿探索中，技术能力固然重要，但那种敢于挑战范式、具备长期主义勇气的团队协作才是实现 AGI 的关键。",
-      "summary": "Sam Altman 在感恩节前夕分享了对团队与家庭的深情告白。他高度赞扬了 OpenAI 团队在攻克科学难题上的勇气与远见，同时感悟了为人父母的幸福，并公开感谢伴侣 Ollie 的坚定支持。",
+      "id": "x-sama-16",
+      "title": "在感恩节之际，Sam Altman 发文表达了对家庭与 OpenAI 团队的致谢",
+      "brief": "【为何关注】推文揭示了 OpenAI 内部对于“用现有 AI 模型攻克前沿科学/数学难题”的前瞻性信念与研发文化，展现了顶尖 AI 团队在面对高难度挑战时的置信度与勇气。这对技术决策者和研究员理解顶尖 AI 实验室的创新驱动力与前沿探索逻辑具有借鉴意义。",
+      "summary": "在感恩节之际，Sam Altman 发文表达了对家庭与 OpenAI 团队的致谢。他特别赞扬了团队成员 Ven 早期便坚定主张利用现有模型去攻克“千禧年大奖难题”，并感叹 OpenAI 聚集了一群兼具卓越才华、坚定自信与探索勇气的创新者。此外，他也分享了为人父后的家庭感悟以及对伴侣 Ollie 坚定支持的感激。",
       "category": "大模型与技术突破",
       "sourceName": "Sam Altman (@sama)",
       "sourceUrl": "https://x.com/sama/status/2125990371897557278"
     },
     {
-      "id": "x-thsottiaux-2",
-      "title": "OpenAI 开发者 Thibault Sottiaux 近期宣布“Banked reset”功能正式上线",
-      "brief": "【为何关注】对于深度使用 OpenAI 开发生态的工程师而言，关注此类底层交互机制的更新至关重要。它暗示了模型状态管理与上下文重置逻辑的进一步优化，有助于开发者构建更稳定、可控的 AI 应用流程。",
-      "summary": "OpenAI 开发者 Thibault Sottiaux 近期宣布“Banked reset”功能正式上线。这一更新旨在优化模型交互的重置机制，提升开发者在复杂任务流中的调试效率。",
+      "id": "x-trq212-4",
+      "title": "前 Anthropic Claude Code 核心开发者 Thariq 近期深度探讨了 AI 评估体系与人机信任边界",
+      "brief": "【为何关注】Thariq 的观点深刻揭示了当前 AI 应用落地的核心痛点：即“信任鸿沟”与“评估维度单一”。对于 AI 从业者而言，这启发我们应从单纯追求模型智商转向构建更精细、更符合业务场景的评估体系，并重新思考如何通过交互设计来弥补 AI 极低的容错空间。",
+      "summary": "前 Anthropic Claude Code 核心开发者 Thariq 近期深度探讨了 AI 评估体系与人机信任边界。他指出，AI 评估不应仅依赖排行榜，而应像 RPG 角色属性面板一样多维化，并强调了 AI 在容错率与决策对齐上的严苛挑战。",
+      "category": "大模型与技术突破",
+      "sourceName": "Thariq (@trq212)",
+      "sourceUrl": "https://x.com/trq212/status/2127117052590891357"
+    },
+    {
+      "id": "x-thsottiaux-15",
+      "title": "OpenAI 工程师 Thibault Sottiaux 近日宣布“Banked reset”功能正式上线",
+      "brief": "【为何关注】该更新涉及模型底层架构的运行状态管理，对于关注大模型推理效率与系统鲁棒性的开发者而言，这是优化长上下文任务处理流程的重要参考信号。",
+      "summary": "OpenAI 工程师 Thibault Sottiaux 近日宣布“Banked reset”功能正式上线。这一更新旨在优化模型运行状态的重置机制，提升系统在处理复杂任务时的稳定性和响应效率。",
       "category": "大模型与技术突破",
       "sourceName": "Thibault Sottiaux (@thsottiaux)",
       "sourceUrl": "https://x.com/thsottiaux/status/2125853628250599730"
     },
     {
-      "id": "gh-firecrawl-15",
-      "title": "Firecrawl：将任意网页转化为大模型可读数据的统一基础设施",
-      "brief": "【为何关注】今日激增 833 Star，反映了开发者对高质量 AI 数据清洗工具的迫切需求。它是连接互联网与 LLM 的关键桥梁，极具工程落地价值。",
-      "summary": "Firecrawl 旨在解决 AI Agent 在获取高质量实时数据时的“数据孤岛”与“格式混乱”痛点。其核心架构通过统一的 API 接口，将复杂的网页内容自动清洗、转化为适合 LLM 处理的 Markdown 或结构化数据。该项目支持爬取、抓取及整合 550+ 数据源，极大简化了 RAG（检索增强生成）系统的构建流程。无论是构建自动化搜索代理，还是进行大规模数据采集，Firecrawl 均能提供稳定、高效的底层数据支撑，是当前 AI 应用层开发中不可或缺的中间件。",
+      "id": "x-amasad-5",
+      "title": "Replit CEO Amjad Masad 近期深度探讨了 AI 对科学发现的“双刃剑”效应，指出 AI 在整合现有知识方面表现卓越，但可能导致人类基础科...",
+      "brief": "【为何关注】Amjad 对 AI 科学发现潜力的批判性思考非常深刻，提醒从业者警惕 AI 带来的“局部最优解陷阱”。同时，他对模型异常行为的敏锐洞察，为 AI 安全性与模型可控性研究提供了极具价值的视角，值得每一位关注大模型演进的开发者深思。",
+      "summary": "Replit CEO Amjad Masad 近期深度探讨了 AI 对科学发现的“双刃剑”效应，指出 AI 在整合现有知识方面表现卓越，但可能导致人类基础科学创新能力的退化。此外，他对近期关于 Claude 模型表现异常的争议表示高度关注，并对 Gemini 4 的性能给予了肯定。",
+      "category": "开源生产力工具",
+      "sourceName": "Amjad Masad (@amasad)",
+      "sourceUrl": "https://x.com/amasad/status/2127126504438214988"
+    },
+    {
+      "id": "x-rauchg-6",
+      "title": "Vercel CEO Guillermo Rauch 近期深度探讨了智能体时代下个人价值的重构",
+      "brief": "【为何关注】Rauch 的观点精准捕捉了 AI 时代人才价值的范式转移：从“执行者”向“架构师/资源分配者”转型。对于 AI 从业者而言，这不仅是关于技术栈的更新，更是关于如何利用智能体杠杆实现个人效能指数级增长的深刻启示。",
+      "summary": "Vercel CEO Guillermo Rauch 近期深度探讨了智能体时代下个人价值的重构。他指出，传统的逻辑解题能力正在商品化，未来的核心竞争力在于如何高效分配 Token 资源并规模化创造价值，而非单纯依赖人类大脑的“经典计算”能力。",
+      "category": "大模型与技术突破",
+      "sourceName": "Guillermo Rauch (@rauchg)",
+      "sourceUrl": "https://x.com/rauchg/status/2127185069630713936"
+    },
+    {
+      "id": "x-levie-7",
+      "title": "Box CEO Aaron Levie 深度剖析了 AI Agent 从实验走向生产环境的现实挑战，指出随着模型能力的指数级跃升，企业面临的核心瓶颈已从“模...",
+      "brief": "【为何关注】Levie 的观点精准切中了当前 AI 落地从“玩具阶段”进入“生产阶段”的痛点。对于 AI 从业者而言，他指出的“非确定性系统管理”与“业务流程重构”是未来 2-3 年企业级 AI 服务的核心壁垒，建议重点关注 Agent 架构设计、数据管线集成及垂直行业实施方案的商业化潜力。",
+      "summary": "Box CEO Aaron Levie 深度剖析了 AI Agent 从实验走向生产环境的现实挑战，指出随着模型能力的指数级跃升，企业面临的核心瓶颈已从“模型能力”转向“复杂业务流程的架构重构”。他强调，未来几年将涌现大量针对特定垂直领域的 AI 实施服务机会，能够解决 Agent 落地中数据管线、人机协作及非确定性系统管理的企业将占据先机。",
+      "category": "AI 投资与商业",
+      "sourceName": "Aaron Levie (@levie)",
+      "sourceUrl": "https://x.com/levie/status/2127123010494865813"
+    },
+    {
+      "id": "gh-firecrawl-21",
+      "title": "Firecrawl：构建AI智能体的统一数据抓取与知识基础设施",
+      "brief": "【为何关注】今日激增 655 Star，反映了开发者对高质量 AI 数据摄入方案的迫切需求。其将复杂爬虫逻辑封装为 LLM 友好格式的思路，是当前 AI 工程化落地的标杆，极具参考价值。",
+      "summary": "Firecrawl 旨在解决大模型应用中“数据获取难、清洗繁琐”的核心痛点。它通过统一的 API 接口，将网页内容自动转化为适合 LLM 处理的 Markdown 格式，并支持爬取、搜索及接入 550+ 数据源。系统架构上，它屏蔽了复杂的反爬策略与渲染逻辑，实现了从原始网页到结构化知识库的无缝衔接。该项目极大地降低了 RAG（检索增强生成）与 AI Agent 开发的数据工程门槛，是构建高性能知识库与自动化智能体不可或缺的基础设施。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: firecrawl/firecrawl",
       "sourceUrl": "https://github.com/firecrawl/firecrawl"
     },
     {
-      "id": "gh-ghost-downloader-3-14",
-      "title": "Ghost-Downloader-3：全能型高性能资源下载解决方案",
-      "brief": "【为何关注】今日激增 843 Star，证明了其在复杂网络环境下卓越的工程稳定性。对于需要处理大规模数据采集的 AI 从业者而言，这是一个极具参考价值的高效工具库。",
-      "summary": "Ghost-Downloader-3 是一款基于 Python 构建的现代化下载引擎，旨在解决多源资源获取困难、下载速度受限及协议支持不全的痛点。该项目采用模块化架构，深度集成多线程并发控制与智能断点续传机制，支持 HTTP/HTTPS、FTP 及多种流媒体协议。其核心优势在于极简的 API 调用接口与强大的资源解析能力，能够无缝适配各类自动化脚本与爬虫系统。无论是处理大规模数据抓取，还是作为个人高效下载工具，它都展现了极高的稳定性和扩展性，是目前 GitHub 上最受关注的下载类开源项目之一。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: XiaoYouChR/Ghost-Downloader-3",
-      "sourceUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
-    },
-    {
-      "id": "gh-cli-anything-17",
-      "title": "CLI-Anything: 将各类软件转化为 AI Agent 原生交互接口",
-      "brief": "【为何关注】该项目今日 Star 激增 668，显示出开发者对 AI 自动化控制系统的高度关注。它是连接 LLM 与复杂软件生态的桥梁，对于致力于构建自主智能体或提升终端自动化效率的从业者而言，是当前不可忽视的核心工具。",
-      "summary": "CLI-Anything 是一个旨在打破传统软件交互壁垒的创新框架，通过将各类命令行工具与软件功能“Agent 化”，使大模型能够无缝调用本地及远程程序。其架构核心在于构建了一个统一的 CLI-Hub 协议层，能够自动解析指令并转化为标准化的系统操作。该项目解决了 AI 在复杂软件环境下的“操作最后一公里”问题，支持自动化工作流编排、跨平台任务执行及复杂环境下的指令映射，是构建下一代自主智能体（Autonomous Agents）的关键基础设施。",
+      "id": "gh-cli-anything-22",
+      "title": "CLI-Anything: 赋予传统命令行工具AI原生能力的自动化交互框架",
+      "brief": "【为何关注】该项目今日激增 622 Star，显示出开发者对 AI 深度集成 CLI 环境的迫切需求。它是连接 LLM 与底层系统操作的桥梁，对于追求自动化运维与 Agent 开发的从业者而言，是当前不可错过的技术风向标。",
+      "summary": "CLI-Anything 旨在打破传统 CLI 工具与 AI Agent 之间的壁垒，通过统一的抽象层将各类软件转化为 Agent 可直接调用的原生接口。该项目采用模块化架构，通过智能解析与上下文注入技术，使 AI 能够无缝操控复杂的命令行环境，无需繁琐的脚本编写。其核心价值在于将“命令行操作”转化为“意图驱动的自动化流程”，极大降低了系统运维、开发调试及复杂任务编排的门槛，是构建新一代 AI 驱动型开发工作流的关键基础设施。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: HKUDS/CLI-Anything",
       "sourceUrl": "https://github.com/HKUDS/CLI-Anything"
     },
     {
-      "id": "gh-minimind-18",
-      "title": "MiniMind：极简轻量级大模型，两小时内从零实现预训练",
-      "brief": "【为何关注】今日激增 667 Star，体现了社区对“轻量化 AI 训练”的强烈共鸣。对于想深入理解 LLM 底层原理而非仅调用 API 的开发者，这是目前最易于上手且极具启发性的实战项目。",
-      "summary": "MiniMind 是一个旨在降低大模型（LLM）门槛的极简开源项目，通过仅 64M 参数的精简架构，让开发者能在消费级显卡上于两小时内完成从零到预训练的全流程。该项目剥离了工业级框架的复杂性，通过高度优化的代码实现，清晰展示了 Tokenizer 构建、模型结构设计、预训练及微调的完整闭环。它不仅是学习 Transformer 架构的绝佳教具，也为个人开发者在资源受限环境下探索模型训练提供了极具参考价值的实战范式。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: jingyaogong/minimind",
-      "sourceUrl": "https://github.com/jingyaogong/minimind"
-    },
-    {
-      "id": "gh-last30days-skill-19",
-      "title": "last30days-skill：基于多源实时数据的AI深度调研与智能合成助手",
-      "brief": "【为何关注】今日Star激增664，反映了开发者对“AI Agent+实时数据流”应用场景的强烈需求。其将多源异构数据转化为高质量知识的能力，是当前构建垂直领域智能体不可或缺的组件。",
-      "summary": "该项目是一款面向AI Agent的自动化调研工具，旨在解决用户在面对海量碎片化信息时，难以快速获取高质量、多维度综述的痛点。系统通过集成Reddit、X（Twitter）、YouTube、Hacker News及Polymarket等主流信息源，利用Python构建自动化数据抓取与处理流水线，对跨平台数据进行深度挖掘与语义分析。其核心价值在于将分散的实时动态转化为结构化的“落地总结”，极大提升了市场调研、趋势分析及情报收集的效率，是构建智能研究型Agent的理想参考范式。",
+      "id": "gh-last30days-skill-24",
+      "title": "last30days-skill：基于多源实时数据的AI深度研究与智能综述引擎",
+      "brief": "【为何关注】今日Star激增552，反映了开发者对‘AI Agent+实时搜索+深度合成’工作流的强烈需求。该项目展示了如何将碎片化信息转化为高质量决策依据，是构建自动化研究助手的重要参考范式。",
+      "summary": "该项目是一个高度自动化的AI Agent技能模块，旨在解决信息过载背景下对特定主题进行深度调研的痛点。系统通过集成Reddit、X（Twitter）、YouTube、Hacker News、Polymarket及全网搜索引擎，实时抓取并聚合多维度数据。其核心架构利用大语言模型对多源异构数据进行清洗、交叉验证与逻辑合成，最终输出具有事实依据（Grounded）的深度综述。该工具特别适用于投研分析、技术趋势追踪及复杂议题的快速知识构建，显著降低了人工搜集与整理信息的成本。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: mvanhorn/last30days-skill",
       "sourceUrl": "https://github.com/mvanhorn/last30days-skill"
     },
     {
-      "id": "gh-spec-kit-20",
-      "title": "spec-kit: 规范化软件开发流程（SDD）的自动化工具集",
-      "brief": "【为何关注】作为 GitHub 官方出品的效能工具，spec-kit 今日斩获 586 颗 Star，反映了开发者对标准化开发流程的高度渴求。其在 AI 辅助编程时代能有效规范上下文输入，是提升研发规范性的必备利器。",
-      "summary": "spec-kit 是 GitHub 官方推出的开发辅助工具包，旨在通过自动化手段简化软件设计文档（SDD）及相关开发流程的落地。该项目基于 Python 构建，通过标准化的模板与流程编排，解决了团队在项目初期文档编写繁琐、规范难以统一的痛点。其核心架构强调“配置即文档”，能够无缝集成到现有的 CI/CD 工作流中，实现从需求定义到技术规格的快速转换。该工具特别适用于追求敏捷开发且对工程质量有严格要求的工程团队，是提升研发效能与协作一致性的关键基础设施。",
+      "id": "x-ryolu_-14",
+      "title": "前 Cursor 设计师 Ryo Lu 深度反思 AI 行业现状，质疑“竞赛式”研发带来的失控风险",
+      "brief": "【为何关注】Ryo Lu 作为 Cursor 的早期核心成员，其反思代表了顶级 AI 构建者对技术异化的深刻警醒。这篇文字不仅是技术伦理的探讨，更是对“效率至上”算法思维的有力回击，值得每一位在 AI 浪潮中感到焦虑的从业者深思：我们是在创造工具，还是在被工具重塑？",
+      "summary": "前 Cursor 设计师 Ryo Lu 深度反思 AI 行业现状，质疑“竞赛式”研发带来的失控风险。他呼吁开发者回归“无用之用”的生活本质，警惕将人类异化为机器的效率至上主义，主张 AI 研发应保持对人类社会的责任感与敬畏心。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: github/spec-kit",
-      "sourceUrl": "https://github.com/github/spec-kit"
+      "sourceName": "Ryo Lu (@ryolu_)",
+      "sourceUrl": "https://x.com/ryolu_/status/2126382726400123137"
     },
     {
-      "id": "gh-autoclip-16",
-      "title": "AutoClip: 本地优先的开源AI长视频自动剪辑与分发工具",
-      "brief": "【为何关注】今日激增 700+ Star 反映了创作者对“本地化、零成本”AI 剪辑工具的强烈需求。其 MCP 架构设计极具前瞻性，是 AI 自动化工作流与桌面应用结合的优秀参考范式。",
-      "summary": "AutoClip 是一款旨在替代 OpusClip 的本地化 AI 视频处理方案，通过集成先进的语音识别与视觉分析模型，将长视频（播客、课程、访谈）自动切片为适合抖音、小红书、TikTok 等平台的短视频。系统采用“本地优先”架构，支持离线处理以保障隐私，并内置 MCP（Model Context Protocol）服务，允许开发者通过标准化接口扩展剪辑逻辑。该工具不仅能自动生成字幕、封面及社交媒体文案，还通过零订阅费模式降低了内容创作者的运营成本，是个人开发者构建自动化内容流的理想选择。",
+      "id": "gh-ghost-downloader-3-23",
+      "title": "Ghost-Downloader-3: 多协议全能型高速下载引擎与全平台媒体抓取工具",
+      "brief": "【为何关注】今日 Star 大增 +614，总星突破 2.1 万，足见社区对其强大全能特性的高度认可。对于需要处理媒体资源归档或探索网络传输协议的开发者而言，非常值得关注与借鉴。",
+      "summary": "Ghost-Downloader-3 是一款基于 Python 开发的全能型资源下载工具，旨在解决传统下载器协议单一、资源抓取繁琐的痛点。项目集成了 HTTP/HTTPS、BT 种子、磁力链接以及主流视频平台的解析与抓取能力。系统采用模块化架构设计，结合多线程与分块并行下载技术，大幅提升大文件与网络流媒体的下载效率。其直观的 GUI 界面与丰富的自动化脚本接口，极大地降低了普通用户与开发者在自动化批量抓取、媒体资源归档等场景下的使用门槛。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: XiaoYouChR/Ghost-Downloader-3",
+      "sourceUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "id": "x-petergyang-2",
+      "title": "AI Builder Peter Yang 近期分享了对内容创作、AI 模型迭代及独立开发者商业模式的深度思考",
+      "brief": "【为何关注】Peter Yang 的观点反映了 AI 时代内容消费与商业模式的范式转移：即“信息获取”已商品化，而“个人洞察”成为稀缺品。对于 AI 从业者，他关于模型退步（Regression）的实测反馈以及对“免费软件+托管服务”模式的思考，提供了极具实战价值的行业风向标。",
+      "summary": "AI Builder Peter Yang 近期分享了对内容创作、AI 模型迭代及独立开发者商业模式的深度思考。他指出，在 AI 时代，纯资讯类内容正被 AI 代理取代，而具有情感共鸣的个人化叙事价值凸显；同时，他对 GPT-6.2 的表现表示失望，并探讨了软件行业从订阅制向“免费软件+托管服务”转型的可能性。",
+      "category": "开源生产力工具",
+      "sourceName": "Peter Yang (@petergyang)",
+      "sourceUrl": "https://x.com/petergyang/status/2127235086038995064"
+    },
+    {
+      "id": "gh-autoclip-25",
+      "title": "AutoClip：本地优先的开源 AI 视频剪辑与自动化分发工具",
+      "brief": "【为何关注】今日激增 557 Star，反映了创作者对“去订阅化”AI 工具的迫切需求。其本地优先架构与 MCP 集成能力，为开发者构建自动化内容生产流水线提供了极具参考价值的开源范式。",
+      "summary": "AutoClip 是一款旨在替代 OpusClip 的本地化 AI 视频剪辑解决方案。该项目通过集成先进的 AI 模型，能够自动识别长视频（如播客、课程、访谈）中的高光时刻，并自动完成剪辑、字幕生成、封面设计及多平台发布文案撰写。其核心架构强调“本地优先（Local-first）”与隐私保护，支持 MCP（Model Context Protocol）服务器模式，允许开发者将其无缝集成至现有的 AI 工作流中。该工具完美适配抖音、小红书、TikTok 等主流短视频平台，为内容创作者提供了零订阅费、高定制化的自动化剪辑生产力工具。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: zhouxiaoka/autoclip",
       "sourceUrl": "https://github.com/zhouxiaoka/autoclip"
     },
     {
-      "id": "gh-opensre-21",
-      "title": "OpenSRE：面向 CI/CD 流水线的智能化可靠性保障 Agent",
-      "brief": "【为何关注】今日激增 326 Star，反映了社区对“运维自动化向智能化演进”的迫切需求。对于 AI 从业者而言，该项目是探索 LLM 在 DevOps 故障自愈领域落地的绝佳参考样本。",
-      "summary": "OpenSRE 是一款专为现代 DevOps 流程设计的开源可靠性 Agent，旨在解决 CI/CD 过程中因配置错误、环境漂移及发布风险导致的系统不稳定问题。该项目基于 Python 构建，通过集成自动化诊断、实时监控反馈与智能修复机制，将 SRE 的最佳实践嵌入到流水线中。其核心架构支持插件化扩展，能够无缝对接主流云原生工具链，实现从代码提交到生产环境的全链路可靠性闭环。适用于追求高可用性、希望降低运维人工干预成本的云原生开发与运维团队。",
+      "id": "gh-minimind-26",
+      "title": "MiniMind：两小时从零构建专属 64M 轻量化大模型",
+      "brief": "【为何关注】该项目今日激增 353 Star，反映了社区对‘轻量化、可复现’AI 学习路径的强烈渴求。它是初学者拆解大模型黑盒、进阶者验证算法创新的绝佳切入点。",
+      "summary": "MiniMind 是一个极简主义的大语言模型训练框架，旨在降低 LLM 的学习门槛。它通过高度精简的架构设计，让开发者在消费级硬件上仅需两小时即可完成从零到 64M 参数模型的全流程训练。项目涵盖了从数据预处理、模型架构搭建、预训练到微调（SFT）的完整闭环，代码结构清晰，极大地简化了深度学习的复杂性。对于想要深入理解 Transformer 内部机制、探索模型压缩与轻量化部署的 AI 从业者而言，这是一个极佳的实战教学与实验平台。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: Tracer-Cloud/opensre",
-      "sourceUrl": "https://github.com/Tracer-Cloud/opensre"
+      "sourceName": "GitHub: jingyaogong/minimind",
+      "sourceUrl": "https://github.com/jingyaogong/minimind"
     },
     {
-      "id": "x-levie-7",
-      "title": "Box CEO Aaron Levie 指出，AI Agent 将成为服务型企业的核心驱动力，带来 10 倍的交付效率提升",
-      "brief": "【为何关注】Levie 揭示了 AI 从“辅助工具”向“生产力倍增器”的范式转移，对于 AI 应用开发者而言，这预示着服务业将迎来大规模的 Agent 化重构。该观点启发从业者思考如何将深厚的行业 Know-how 与 Agent 工作流深度耦合，从而突破传统人力密集型业务的增长天花板。",
-      "summary": "Box CEO Aaron Levie 指出，AI Agent 将成为服务型企业的核心驱动力，带来 10 倍的交付效率提升。这一变革将重塑广告、咨询及 IT 等传统行业，为新入局者和积极转型的老牌企业创造巨大的市场增长空间。",
-      "category": "AI 投资与商业",
-      "sourceName": "Aaron Levie (@levie)",
-      "sourceUrl": "https://x.com/levie/status/2125983542475894821"
-    },
-    {
-      "id": "x-rauchg-6",
-      "title": "Guillermo Rauch 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Guillermo Rauch 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Guillermo Rauch 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
-      "category": "大模型与技术突破",
-      "sourceName": "Guillermo Rauch (@rauchg)",
-      "sourceUrl": "https://x.com/rauchg/status/2126037393241424065"
-    },
-    {
-      "id": "x-petergyang-3",
-      "title": "Peter Yang 关注了埃隆·马斯克（Elon Musk）近期推动的青少年投资政策与 SpaceX 股票赠予计划，并表示已为孩子开通账户，期待带他们观看...",
-      "brief": "【为何关注】Peter Yang 展现了科技创作者对科技巨头动态（如 SpaceX 资产分发与新型金融账户）的高敏感度，以及将科技与家庭教育结合的视角。这启发 AI 从业者在关注技术突破的同时，也要思考科技红利与数字文化对下一代教育带来的深远影响。",
-      "summary": "Peter Yang 关注了埃隆·马斯克（Elon Musk）近期推动的青少年投资政策与 SpaceX 股票赠予计划，并表示已为孩子开通账户，期待带他们观看 Starship 星舰发射。此外，他还结合热门游戏《GTA VI》发布了关于假期儿童教育的幽默调侃。",
-      "category": "AI 投资与商业",
-      "sourceName": "Peter Yang (@petergyang)",
-      "sourceUrl": "https://x.com/petergyang/status/2126046533904896077"
-    },
-    {
-      "id": "x-amasad-5",
-      "title": "Amjad Masad 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Amjad Masad 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Amjad Masad 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
+      "id": "gh-spec-kit-27",
+      "title": "github/spec-kit: 助力 SDD 驱动开发的标准化流程工具集",
+      "brief": "【为何关注】作为 GitHub 官方出品的工程化实践工具，今日激增 284 Star 反映了社区对标准化开发流程的迫切需求，非常适合追求研发效能提升的团队与 AI 辅助编程实践者关注。",
+      "summary": "spec-kit 是 GitHub 官方推出的开发辅助工具集，旨在解决软件开发过程中需求定义（SDD）与流程规范化的痛点。该项目通过高度抽象的 Python 框架，将复杂的开发流程转化为可执行的规范，帮助团队在项目初期快速建立标准化的技术文档与执行路径。其核心架构强调“配置即流程”，通过模块化设计支持多种开发范式，显著降低了跨团队协作中的沟通成本与流程损耗，是构建高质量工程化体系的利器。",
       "category": "开源生产力工具",
-      "sourceName": "Amjad Masad (@amasad)",
-      "sourceUrl": "https://x.com/amasad/status/2126018746884243652"
+      "sourceName": "GitHub: github/spec-kit",
+      "sourceUrl": "https://github.com/github/spec-kit"
     },
     {
-      "id": "podcast-13",
+      "id": "gh-heretic-28",
+      "title": "Heretic：无需训练的语言模型行为干预与去审查工具",
+      "brief": "【为何关注】在模型对齐（Alignment）日益受限的背景下，Heretic 提供了极具价值的“反向对齐”思路。今日 Star 激增反映了开发者对模型自主权与去审查化技术的强烈需求，是 AI 调优领域不可忽视的黑科技。",
+      "summary": "Heretic 是一个创新的大模型控制框架，旨在通过非训练（Training-free）手段深度干预 LLM 的行为模式。该项目通过直接修改模型内部权重或激活状态，实现去除审查限制、抑制冗余废话（slop）以及降低模型迎合倾向（sycophancy）等目标。其核心架构避开了昂贵的微调过程，利用模型内部表征的解耦技术，为开发者提供了一种轻量级、可插拔的模型行为定制方案，特别适用于需要高度可控、去偏见化输出的生产环境。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: p-e-w/heretic",
+      "sourceUrl": "https://github.com/p-e-w/heretic"
+    },
+    {
+      "id": "x-nikunj-10",
+      "title": "FPV Ventures合伙人Nikunj Kothari近期深度剖析了硅谷AI初创公司通过“转售算力”虚增ARR的行业乱象，并分享了利用Claude处理复...",
+      "brief": "【为何关注】Nikunj作为一线投资人，其对“虚假ARR”的警示为AI从业者提供了极具价值的避坑指南，有助于理解当前资本市场对AI公司估值的真实逻辑。他将Claude应用于工作流的实践以及对本地化工具的偏好，也为开发者提供了高效利用AI提升个人生产力的范式。",
+      "summary": "FPV Ventures合伙人Nikunj Kothari近期深度剖析了硅谷AI初创公司通过“转售算力”虚增ARR的行业乱象，并分享了利用Claude处理复杂文档及开发本地化社交工具的实战经验。他强调了在AI泡沫中识别真实业务价值的重要性，并持续通过线下闭门沙龙连接行业核心资源。",
+      "category": "开源生产力工具",
+      "sourceName": "Nikunj Kothari (@nikunj)",
+      "sourceUrl": "https://x.com/nikunj/status/2127261837637148904"
+    },
+    {
+      "id": "x-garrytan-8",
+      "title": "YC 总裁 Garry Tan 近期高度评价 Google Gemini 的最新模型 Neon，并将其引入 Agent 集群进行实战测试",
+      "brief": "【为何关注】Garry Tan 的动态反映了顶级开发者对 Gemini 模型性能的真实反馈与工程化痛点，对于关注 Agent 架构与大模型生产环境部署的从业者具有极高参考价值。同时，他关于“业余科学家”的洞察揭示了 AI 正在极大降低科研与探索的门槛，值得思考 AI 如何赋能个人实现跨学科创新。",
+      "summary": "YC 总裁 Garry Tan 近期高度评价 Google Gemini 的最新模型 Neon，并将其引入 Agent 集群进行实战测试。他同时指出 AI 正在让“业余科学家”时代回归，个人通过 AI 工具即可实现天文级别的科学发现。",
+      "category": "开源生产力工具",
+      "sourceName": "Garry Tan (@garrytan)",
+      "sourceUrl": "https://x.com/garrytan/status/2127259402340389114"
+    },
+    {
+      "id": "x-zarazhangrui-9",
+      "title": "AI Builder Zara Zhang 分享了从 LinkedIn 转型 X（原 Twitter）的实战经验，强调了高频发布、去专业化表达以及通过视频建...",
+      "brief": "【为何关注】Zara Zhang 的这套方法论不仅适用于个人品牌建设，更揭示了在 AI 时代“真实性”与“高频互动”是突破算法流量池的核心。对于 AI 从业者而言，如何利用 AI 辅助创作而不丢失个人 IP 的“人味儿”，是极具价值的思考课题。",
+      "summary": "AI Builder Zara Zhang 分享了从 LinkedIn 转型 X（原 Twitter）的实战经验，强调了高频发布、去专业化表达以及通过视频建立真实人设的重要性。她同时关注到创作者在制作视频内容时的心理门槛，旨在通过 AI 工具降低表达成本。",
+      "category": "开源生产力工具",
+      "sourceName": "Zara Zhang (@zarazhangrui)",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2127090614806393265"
+    },
+    {
+      "id": "x-swyx-1",
+      "title": "AI 建设者 Swyx 近期聚焦于 AI 代理支付、UI 设计生成及“公开构建”的策略价值",
+      "brief": "【为何关注】Swyx 的观点兼具技术深度与商业敏锐度，特别适合关注 AI 应用落地（如 Agentic Payments）及产品开发策略的从业者。他关于“存量应用设计迭代”的见解，为 AI 如何切入企业级开发提供了极具价值的视角。",
+      "summary": "AI 建设者 Swyx 近期聚焦于 AI 代理支付、UI 设计生成及“公开构建”的策略价值。他强调在分析 AI 市场时应摒弃简单的线性外推，并指出图像生成模型在处理存量应用（Brownfield）设计迭代中展现出的独特潜力。",
+      "category": "AI 投资与商业",
+      "sourceName": "Swyx (@swyx)",
+      "sourceUrl": "https://x.com/swyx/status/2127281826184265814"
+    },
+    {
+      "id": "podcast-17",
+      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob...",
+      "brief": "【核心提炼】如果你对AI的未来感到困惑，想了解为什么硅谷顶尖人才正从纯软件转向硬科技制造，这期播客是必听之作。它提供了一个极具前瞻性的视角，重新定义了AI与现实世界的互动边界。",
+      "summary": "本期播客邀请了OpenAI前首席研究官、Arda创始人Bob McGrew，深入探讨了AI从数字世界向物理世界跨越的必要性。核心Takeaway：通往超级智能（Superintelligence）的终极路径并非仅限于算法迭代，而是必须通过物理世界的重塑来实现。反直觉洞见在于，尽管AI在数字领域突飞猛进，但现实世界的物理环境（如交通、制造效率）在过去十年中几乎未发生本质改变，这种“数字繁荣与物理停滞”的割裂是AI进一步发展的瓶颈。Bob强调，真正的超级智能需要具备干预原子世界的能力，即“机器制造机器”的闭环，而非仅仅停留在代码层面的递归自我改进。正如他所言：“我们必须打破对数字世界的纯粹关注，去触碰物理世界，因为没有物理世界的改变，超级智能将永远被困在屏幕之内。”",
+      "category": "论文前沿",
+      "sourceUrl": "https://www.youtube.com/watch?v=_wLzJINt9iQ"
+    },
+    {
+      "id": "podcast-18",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "brief": "【核心提炼】本期播客深度拆解了垂直领域 AI Agent 的产品哲学与真实落地踩坑经验。无论是 Jeff 提出的“用户反感选择模型”的反直觉观察，还是将电子表格与 Agent 工作流融合的 UI 思考，都对大模型应用创业者与产品经理具备极强的实操参考价值。",
+      "summary": "一句话核心 Takeaway：GTM（去向市场拓展）本质上是一场需要创新工具支撑的“创意工程”，AI Agent 的落地关键在于将大模型的复杂性隐于无形，并重塑电子表格形态以实现大规模数据清洗与智能筛选。\n\n反直觉洞见：用户根本不在乎底层用了什么模型，甚至“极度讨厌”界面上的模型选择器（Model Selector）；此外，分析 Agent 执行轨迹会发现，当前模型依然相当“笨拙”，经常陷入重复执行相同错误指令的死循环。\n\n精彩金句与核心内容：Clay 凭借电子表格 UI 成为垂直领域 AI 落地标杆。Jeff Barg 透露，依托 4000 万家公司的数据集，利用 AI Agent 筛选全网适配客户的成本已降至 1500 美元左右，原本需耗费数天的数据分析现在 60 秒内即可完成。节目中他还坦诚分享了作为 ChatGPT App 首批伙伴、在上线前两天被 OpenAI 无限期推迟的敏捷“踩坑”教训。 Clay 证明了真正的 AI 原生产品应将 B2B 销售工具转化为极具创造力的增长引擎。",
+      "category": "开源生产力工具",
+      "sourceUrl": "https://www.youtube.com/watch?v=qjPcaZf_plo"
+    },
+    {
+      "id": "podcast-19",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "brief": "【核心提炼】如果你想了解 AI 行业“卖铲子”生意中最核心的环节——数据供应链，这期播客是必听内容。它揭示了模型训练从“堆数据”到“精细化工程”的范式转移，非常适合关注 AI 基础设施与商业化落地的从业者。",
+      "summary": "本期 Latent Space 播客邀请了 G2i CEO Gabe Greenberg，深入探讨了 AI 训练数据市场的演变。核心 Takeaway：高质量 AI 模型的竞争已从“通用数据标注”转向“高难度、专家级任务驱动”的定制化数据生产。反直觉洞见在于，随着模型能力的提升，训练数据必须处于“刚好难”的区间——太简单则无效，太难则变成了评测集（Eval）。Gabe 指出，行业已从廉价的众包标注转向由资深工程师主导的复杂数据集构建。精彩金句：“数据标注的难度在于，你必须让任务处于模型当前能力的边缘，既能被训练，又具备足够的挑战性。”",
+      "category": "开源生产力工具",
+      "sourceUrl": "https://www.youtube.com/@LatentSpacePod"
+    },
+    {
+      "id": "podcast-20",
       "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "brief": "【核心提炼】深度播客能听到创始人和研究者不公开在社交媒体深谈的思考框架与真实踩坑经验，极具启发性。",
-      "summary": "本期 Latent Space 聚焦「The Revolution vs The Renaissance — Thariq Shihipar, OpenAI」，嘉宾从一线实践角度深入剖析了行业趋势与技术落地中的反直觉观察。",
+      "brief": "【核心提炼】如果你对 AI Agent 的未来方向感到困惑，或者在“自动化开发”与“产品品味”之间寻找平衡，这期播客提供了极具洞察力的视角。它不仅是技术讨论，更是关于如何利用 AI 提升个人创作深度的一堂必修课。",
+      "summary": "本期播客探讨了 AI 时代的双重性：工业革命（规模化生产）与文艺复兴（个性化创作）。核心 Takeaway 是，AI 开发者应警惕过度追求“全自动黑盒工厂”，转而通过“人机回环”将人类的品味与直觉重新注入开发过程。反直觉洞见在于，很多 AI 生成的“垃圾内容”（slop）并非源于模型能力不足，而是因为开发者在构建过程中脱离了实际使用（dogfooding），导致产品虽技术完美却缺乏灵魂。精彩金句：“我们不仅需要工业革命带来的规模化效率，更需要文艺复兴带来的艺术品味与个人表达。”",
       "category": "开源生产力工具",
       "sourceUrl": "https://www.youtube.com/watch?v=Qe9d9dWyED0"
     },
     {
-      "id": "x-zarazhangrui-9",
-      "title": "AI Builder Zara Zhang 分享了从 LinkedIn 转型 X（原 Twitter）的 12 条实战心法",
-      "brief": "【为何关注】对于希望通过个人品牌建设来赋能 AI 创业或职业发展的从业者，这篇指南极具参考价值。它揭示了 X 平台独特的社交逻辑，即如何通过去中心化的互动和真实的人格化表达，在 AI 噪音中脱颖而出。",
-      "summary": "AI Builder Zara Zhang 分享了从 LinkedIn 转型 X（原 Twitter）的 12 条实战心法。她强调 X 是一个去中心化的“派对”，核心在于通过高频输出、真实表达和互动来建立个人影响力，而非像 LinkedIn 那样进行职场公关。",
+      "id": "x-thenanyu-3",
+      "title": "OpenAI Codex 开发者 Nan Yu 对当前 AI 交互界面的营销炒作进行了直白澄清，指出语音对话、多模态图文交互乃至指令生成网站本质上依然属于“...",
+      "brief": "【为何关注】作为 OpenAI Codex 团队核心 Builder 及前 Linear 产品专家，Nan Yu 站在一线视角提醒从业者剥离 AI 概念噱头、直击交互本质。他对“交互范式仍未脱离 Chat”的解构以及对 AI 行业资本过热的冷静反思，非常值得产品经理与开发者参考，避免将旧功能的包装重塑误判为底层范式的突破。",
+      "summary": "OpenAI Codex 开发者 Nan Yu 对当前 AI 交互界面的营销炒作进行了直白澄清，指出语音对话、多模态图文交互乃至指令生成网站本质上依然属于“Chat（对话）”范畴，且 ChatGPT 早就实现了这些功能。同时，他对当下科技界数万亿美元资本投入背后的营销泡沫（LARP）与社交平台算法推荐退化表达了吐槽与反思。",
       "category": "AI 投资与商业",
-      "sourceName": "Zara Zhang (@zarazhangrui)",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2126055939749118294"
+      "sourceName": "Nan Yu (@thenanyu)",
+      "sourceUrl": "https://x.com/thenanyu/status/2127097685966819830"
     },
     {
-      "id": "x-swyx-1",
-      "title": "Swyx 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Swyx 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Swyx 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
-      "category": "开源生产力工具",
-      "sourceName": "Swyx (@swyx)",
-      "sourceUrl": "https://x.com/swyx/status/2126201671026180469"
+      "id": "x-danshipper-13",
+      "title": "Every CEO Dan Shipper 近期探讨了 AI 能力指数级增长的局限性",
+      "brief": "【为何关注】该观点为当前过度迷信“AI 算力/能力曲线”的行业叙事泼了一盆冷水，提醒从业者在评估 AI 落地时，需将实验室指标与复杂的现实工作场景区分开来，避免陷入技术决定论的盲区。",
+      "summary": "Every CEO Dan Shipper 近期探讨了 AI 能力指数级增长的局限性。他指出，虽然实验室数据能有效衡量 AI 性能，但将其直接用于预测人类工作形态的未来则是误导性的。",
+      "category": "论文前沿",
+      "sourceName": "Dan Shipper (@danshipper)",
+      "sourceUrl": "https://x.com/danshipper/status/2126397711033438535"
+    },
+    {
+      "id": "x-mattturck-12",
+      "title": "知名投资人 Matt Turck 近期分享了对 AI Agent 经济影响的独到见解，认为 Agent 将通过自动化繁琐任务显著提升社会生产力",
+      "brief": "【为何关注】Turck 对 AI Agent 的经济模型分析非常直观，揭示了 Agent 如何通过释放人类时间来创造宏观经济增量。对于关注 AI 应用层商业化路径的从业者，这种从生活场景切入的经济学视角极具启发意义。",
+      "summary": "知名投资人 Matt Turck 近期分享了对 AI Agent 经济影响的独到见解，认为 Agent 将通过自动化繁琐任务显著提升社会生产力。此外，他还以幽默口吻调侃了 VC 行业与创始人之间的互动，并表达了对法国政治走向的关注。",
+      "category": "AI 投资与商业",
+      "sourceName": "Matt Turck (@mattturck)",
+      "sourceUrl": "https://x.com/mattturck/status/2126711130697703808"
     },
     {
       "id": "x-adityaag-11",
-      "title": "前 Dropbox CTO Aditya Agarwal 在社交媒体上转发了一则关于 AI 行业荒诞现状的动态",
-      "brief": "【为何关注】作为硅谷资深技术领袖，Aditya 的此类评论往往指向 AI 泡沫或行业乱象。关注他的视角，有助于 AI 从业者在狂热的市场情绪中保持冷静，识别哪些是真正的技术突破，哪些仅仅是营销噱头。",
-      "summary": "前 Dropbox CTO Aditya Agarwal 在社交媒体上转发了一则关于 AI 行业荒诞现状的动态。他以“你真的无法编造这些内容”为评语，暗示了当前 AI 领域中某些令人啼笑皆非的过度炒作或离奇事件。",
-      "category": "大模型与技术突破",
+      "title": "前Dropbox CTO Aditya Agarwal近期分享了对宇宙复杂性与人类工具构建能力的哲学思考",
+      "brief": "【为何关注】作为资深技术架构师，Aditya的观点提醒AI从业者：在追求通用人工智能（AGI）的过程中，不要过度迷信“简单法则”，而应专注于构建能够处理复杂现实的抽象系统。这种从“寻找简单答案”到“构建复杂工具”的思维转变，是AI产品设计的核心心法。",
+      "summary": "前Dropbox CTO Aditya Agarwal近期分享了对宇宙复杂性与人类工具构建能力的哲学思考。他认为人类不应期待宇宙遵循简单的规律，而应通过构建抽象工具来驾驭这种复杂性。",
+      "category": "开源生产力工具",
       "sourceName": "Aditya Agarwal (@adityaag)",
-      "sourceUrl": "https://x.com/adityaag/status/2126201584094748886"
-    },
-    {
-      "id": "x-mattturck-8",
-      "title": "知名投资人 Matt Turck 在感恩节之际，以幽默口吻调侃了创投圈的“内卷”现状",
-      "brief": "【为何关注】Matt Turck 作为 MAD Landscape 的操盘手，其动态是洞察 AI 行业格局的风向标。此条推文展现了顶级投资人在节日期间仍保持对市场动态的高度敏感，提醒从业者关注行业生态建设与信息输出的重要性。",
-      "summary": "知名投资人 Matt Turck 在感恩节之际，以幽默口吻调侃了创投圈的“内卷”现状。他指出目前尚未收到创始人的联络，并对同行在思想领导力、播客及市场图谱方面的贡献表达了谢意。",
-      "category": "AI 投资与商业",
-      "sourceName": "Matt Turck (@mattturck)",
-      "sourceUrl": "https://x.com/mattturck/status/2126068708527198482"
-    },
-    {
-      "id": "x-nikunj-10",
-      "title": "FPV Ventures 合伙人 Nikunj Kothari 分享了一个基于本地数据库的自动化脚本，旨在帮助用户在感恩节期间向过去一年中互动频繁的联系人发...",
-      "brief": "【为何关注】该项目展示了如何利用本地数据接口（Local Data Access）解决个人生产力痛点，是“AI 辅助开发”与“本地隐私优先”结合的典型案例。对于关注自动化工具开发和个人数据利用的从业者，该脚本提供了极佳的工程参考。",
-      "summary": "FPV Ventures 合伙人 Nikunj Kothari 分享了一个基于本地数据库的自动化脚本，旨在帮助用户在感恩节期间向过去一年中互动频繁的联系人发送问候。该项目完全在本地运行，无需 AI 参与，解决了社交维护中的“遗忘焦虑”。",
-      "category": "大模型与技术突破",
-      "sourceName": "Nikunj Kothari (@nikunj)",
-      "sourceUrl": "https://x.com/nikunj/status/2126133563292803100"
-    },
-    {
-      "id": "x-thenanyu-4",
-      "title": "前 OpenAI 工程师 Nan Yu 指出，语音交互、图像输入及网页生成等功能本质上都是“聊天”体验的延伸",
-      "brief": "【为何关注】该观点提醒 AI 产品开发者，应警惕“功能堆砌”陷阱，回归以对话为核心的交互范式。对于追求极简主义的产品设计具有重要的参考价值。",
-      "summary": "前 OpenAI 工程师 Nan Yu 指出，语音交互、图像输入及网页生成等功能本质上都是“聊天”体验的延伸。他强调这些能力在 ChatGPT 中已高度集成，开发者应回归交互本质，而非过度拆解功能。",
-      "category": "大模型与技术突破",
-      "sourceName": "Nan Yu (@thenanyu)",
-      "sourceUrl": "https://x.com/thenanyu/status/2126036677642928363"
+      "sourceUrl": "https://x.com/adityaag/status/2127254094570029210"
     }
   ]
 }
