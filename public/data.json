@@ -2,246 +2,237 @@
   "date": "2026年12月16日 · 星期三",
   "items": [
     {
-      "id": "x-claudeai-18",
-      "title": "Claude 正式推出自定义主屏幕小组件（Widgets）测试版，支持 iOS 和 Android 平台",
-      "brief": "【为何关注】此更新标志着 AI 从“对话窗口”向“系统级交互”的重大演进，展示了 Agent 如何通过小组件深度嵌入用户工作流。对于开发者而言，这种‘自然语言生成 UI’的模式预示了未来应用构建方式的范式转移。",
-      "summary": "Claude 正式推出自定义主屏幕小组件（Widgets）测试版，支持 iOS 和 Android 平台。用户可通过自然语言描述需求，让 Claude 自动构建并连接应用数据，实现实时更新与交互式操作。",
-      "category": "AI 投资与商业",
+      "id": "x-claudeai-17",
+      "title": "Claude 近期动作频频：Salesforce 集成功能正式向企业用户全面开放，并新增了营销与商务模块；同时，Claude 引入了用户个人主页与用户名系统...",
+      "brief": "【为何关注】Claude 正从单一的对话模型向“集成化工作流平台”转型，通过 Salesforce 深度集成和科研工具的内嵌，展示了 AI 在企业级业务流程与专业垂直领域的高效渗透。对于开发者和企业用户而言，关注其如何通过 Artifacts 和个人主页构建生态闭环，将有助于理解 AI 协作工具的未来演进方向。",
+      "summary": "Claude 近期动作频频：Salesforce 集成功能正式向企业用户全面开放，并新增了营销与商务模块；同时，Claude 引入了用户个人主页与用户名系统以增强社区互动，并将专业的 Claude Science 科研工具深度整合进主应用，进一步强化了其作为生产力平台的综合能力。",
+      "category": "开源生产力工具",
       "sourceName": "Claude (@claudeai)",
-      "sourceUrl": "https://x.com/claudeai/status/2132534218920202273"
-    },
-    {
-      "id": "x-sama-17",
-      "title": "OpenAI CEO Sam Altman 近期在社交媒体上发布了一系列神秘预告，暗示公司即将推出重磅更新",
-      "brief": "【为何关注】Altman 的高频预告通常预示着 OpenAI 在模型能力或产品形态上的重大迭代。对于从业者而言，关注这些“魔法”时刻有助于捕捉 AGI 演进的最新技术风向与产品落地节奏。",
-      "summary": "OpenAI CEO Sam Altman 近期在社交媒体上发布了一系列神秘预告，暗示公司即将推出重磅更新。他将这种技术突破带来的体验比作“超级英雄”，并明确表示这并非圣诞礼物，但足以令人感到振奋。",
-      "category": "大模型与技术突破",
-      "sourceName": "Sam Altman (@sama)",
-      "sourceUrl": "https://x.com/sama/status/2132570430586376613"
+      "sourceUrl": "https://x.com/claudeai/status/2132962348159676551"
     },
     {
       "id": "x-thsottiaux-3",
-      "title": "OpenAI 的 Thibault Sottiaux 宣布其重磅 AI 功能正式上线，目前已向 Pro 与 Business 100 订阅用户开放，并计划在...",
-      "brief": "【为何关注】该动态预示着 OpenAI 在桌面端深度集成及高算力 AI 应用上的重大进展，值得关注其如何平衡高性能模型与端侧算力限制。对于开发者而言，其分阶段的灰度发布策略及对不同订阅层级的差异化赋能，是观察 AI 产品商业化落地的极佳样本。",
-      "summary": "OpenAI 的 Thibault Sottiaux 宣布其重磅 AI 功能正式上线，目前已向 Pro 与 Business 100 订阅用户开放，并计划在假期期间逐步覆盖 Plus 用户。该功能首发支持 macOS，Windows 版本紧随其后，因其极高的算力需求，目前正处于分阶段部署阶段。",
-      "category": "论文前沿",
+      "title": "OpenAI 开发者 Thibault Sottiaux 近期展示了在极限运动场景下使用 GPT-6.3 Astra 的持久模式（persistent mo...",
+      "brief": "【为何关注】该动态展示了 AI 在极端物理环境下的实时响应与持续任务处理能力，对于关注多模态模型在边缘计算及实时交互领域应用的开发者具有极高的参考价值。",
+      "summary": "OpenAI 开发者 Thibault Sottiaux 近期展示了在极限运动场景下使用 GPT-6.3 Astra 的持久模式（persistent mode）。这一演示暗示了 AI 模型在实时、高动态环境下的持续交互能力与稳定性已取得显著进展。",
+      "category": "开源生产力工具",
       "sourceName": "Thibault Sottiaux (@thsottiaux)",
-      "sourceUrl": "https://x.com/thsottiaux/status/2132579380165849579"
+      "sourceUrl": "https://x.com/thsottiaux/status/2132943121143239029"
+    },
+    {
+      "id": "gh-decepticon-19",
+      "title": "Decepticon: 基于AI驱动的红队自动化渗透测试智能体",
+      "brief": "【为何关注】今日激增超2600星，反映了AI Agent在网络安全攻防领域爆发的落地需求。该项目是AI与安全自动化结合的标杆，极具研究与实战价值。",
+      "summary": "Decepticon 是一个专为红队演练设计的自主黑客智能体，旨在通过自动化手段模拟真实攻击路径。该项目利用 Python 构建，核心架构集成了先进的 LLM 推理引擎与渗透测试工具链，能够自主执行侦察、漏洞扫描及利用尝试。它解决了传统渗透测试中人工效率低、覆盖面受限的痛点，通过智能决策链实现持续的攻击面评估。适用于安全研究人员进行自动化漏洞挖掘、红队模拟演练及企业内部安全合规性验证，是AI安全领域极具潜力的自动化框架。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: BitterSecurity/Decepticon",
+      "sourceUrl": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "id": "x-sama-16",
+      "title": "Sam Altman 分享了关于数学能力更新的最新进展，并幽默地评价了团队成员 Dan 在描述技术细节时独特的用词风格",
+      "brief": "【为何关注】对于 AI 从业者而言，关注 OpenAI 在数学推理（Reasoning）领域的底层优化至关重要。该推文侧面反映了团队在追求模型逻辑严密性的同时，依然保持着对技术表达精确性的高度重视。",
+      "summary": "Sam Altman 分享了关于数学能力更新的最新进展，并幽默地评价了团队成员 Dan 在描述技术细节时独特的用词风格。此次更新暗示了 OpenAI 在模型逻辑推理与数学解题能力上的持续迭代。",
+      "category": "论文前沿",
+      "sourceName": "Sam Altman (@sama)",
+      "sourceUrl": "https://x.com/sama/status/2132863679729144211"
     },
     {
       "id": "gh-hyperframes-20",
-      "title": "Hyperframes：基于代码驱动的开源AI视频编辑与渲染引擎",
-      "brief": "【为何关注】今日激增超3000星，标志着“视频即代码（Video-as-Code）”范式的爆发。对于AI从业者而言，这是将大模型能力转化为视觉生产力的最佳切入点，值得重点关注。",
-      "summary": "Hyperframes 是 HeyGen 推出的开源视频创作框架，旨在通过代码（HTML/CSS）定义视频内容，并利用 AI 模型（Claude Code/Codex）实现自动化剪辑与渲染。该项目打破了传统非线性编辑软件的交互壁垒，允许开发者通过编写代码生成高质量 MP4 文件。其核心架构将视频流处理与 AI 生成能力深度集成，支持从零创建或重构现有素材。该工具极大地降低了程序化视频生产的门槛，非常适合需要批量化、自动化或动态化视频输出的开发者与内容创作者使用。",
+      "title": "Hyperframes：基于 HTML/CSS 渲染的开源 AI 视频创作引擎",
+      "brief": "【为何关注】今日激增 2,126 Star，标志着“代码生成视频”范式已成为 AI 领域的新风口。对于寻求将前端技术与 AI 视频工作流结合的开发者，这是目前最值得深入研究的工业级开源方案。",
+      "summary": "Hyperframes 是 HeyGen 推出的开源视频编辑框架，旨在通过“代码即视频”的理念重塑内容创作流程。该项目允许开发者利用 HTML 和 CSS 构建视觉元素，并集成 Claude Code 或 Codex 等 AI 模型进行自动化剪辑与素材重构。其核心架构将前端渲染技术与视频合成流水线深度融合，支持将网页代码直接导出为高质量 MP4 文件。该工具极大地降低了视频制作的门槛，特别适用于批量化视频生成、动态数据可视化及程序化内容创作场景，为 AI 驱动的视频生产提供了标准化的技术底座。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: heygen-com/hyperframes",
       "sourceUrl": "https://github.com/heygen-com/hyperframes"
     },
     {
       "id": "gh-hentai-park-21",
-      "title": "Hentai-Park: 全能型成人内容聚合客户端与资源管理平台",
-      "brief": "【为何关注】今日激增超2600颗星，展现了开发者对高性能跨平台内容聚合架构的强烈需求。其在复杂多媒体资源处理与隐私安全设计上的实践，对构建同类内容分发应用具有极高的技术参考价值。",
-      "summary": "Hentai-Park 是一款基于 TypeScript 构建的跨平台成人内容聚合客户端，旨在解决用户在多平台间切换浏览图集、视频、音声及游戏资源的碎片化痛点。系统通过统一的聚合搜索与排行榜机制，实现了资源的高效发现与整合。核心特性包括沉浸式阅读与播放体验、智能订阅追更系统、离线下载支持以及完善的隐私保护机制。该项目架构设计兼顾了多端兼容性与用户数据安全，为垂直领域的内容消费提供了高度集成化的解决方案，是构建复杂多媒体内容分发系统的优秀参考范例。",
+      "title": "Hentai-Park: 一站式跨平台成人内容聚合与管理客户端",
+      "brief": "【为何关注】今日激增近 2000 Star，体现了社区对高性能多媒体聚合工具的强劲需求。其在复杂异构数据源整合与本地化隐私架构上的设计，对从事爬虫开发与跨平台应用构建的开发者极具参考价值。",
+      "summary": "Hentai-Park 是一款功能完备的跨平台成人内容聚合客户端，旨在解决用户在多平台间切换浏览、资源分散及隐私保护的痛点。系统采用 TypeScript 构建，支持图集、视频、音声、小说及游戏资源的统一检索与管理。核心特性包括多源聚合搜索、实时排行榜、个性化订阅追更、离线缓存下载以及严密的隐私加密机制。该项目通过模块化架构实现了对复杂内容生态的标准化封装，为开发者提供了一个处理大规模多媒体资源抓取、解析与本地化存储的优秀参考范例。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: twobirdsfly/Hentai-Park",
       "sourceUrl": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
-      "id": "x-joshwoodward-2",
-      "title": "Google Gemini 正式推出全新的 Agent 模式，主打类似即时通讯的连续对话体验，旨在处理日常琐事与快速问答",
-      "brief": "【为何关注】该动态揭示了 Google 将 Agent 交互与传统 Chat 模式解耦的战略方向，即通过“轻量化连续流”提升用户粘性。对于 AI 产品经理而言，如何平衡“任务型 Agent”与“深度协作 Chat”的交互体验，是当前产品设计的核心课题。",
-      "summary": "Google Gemini 正式推出全新的 Agent 模式，主打类似即时通讯的连续对话体验，旨在处理日常琐事与快速问答。该功能已在美、加、澳、韩四国上线，且 Google 内部测试显示用户对其依赖度极高，未来还将进一步升级传统聊天界面的交互能力。",
-      "category": "开源生产力工具",
-      "sourceName": "Josh Woodward (@joshwoodward)",
-      "sourceUrl": "https://x.com/joshwoodward/status/2132521071551402326"
+      "id": "x-amasad-7",
+      "title": "Replit CEO Amjad Masad 近期展示了“以 Replit 构建 Replit”的极致工程实践，通过 Replit Missions 优化计...",
+      "brief": "【为何关注】Amjad 的实践展示了 AI Agent 在复杂工程任务（如计费系统重构与形式化验证）中的落地潜力，证明了“AI 驱动开发”不仅是辅助，更能实现系统级优化。对于从业者而言，这不仅是关于工具链的思考，更是关于 AI 如何重塑软件工程范式的深刻启示。",
+      "summary": "Replit CEO Amjad Masad 近期展示了“以 Replit 构建 Replit”的极致工程实践，通过 Replit Missions 优化计费系统实现了 9 倍性能提升。此外，他还探讨了关于数字文明与人类存在时机的哲学思考，体现了其作为“文明主义者”对 AI 长期影响的深度关注。",
+      "category": "大模型与技术突破",
+      "sourceName": "Amjad Masad (@amasad)",
+      "sourceUrl": "https://x.com/amasad/status/2132897122131612024"
     },
     {
-      "id": "gh-decepticon-22",
-      "title": "Decepticon: 基于AI驱动的红队自动化渗透测试智能体",
-      "brief": "【为何关注】今日激增1,685颗星，反映了社区对AI赋能安全自动化的高度渴望。其将LLM决策能力引入渗透测试的架构思路，是安全从业者探索AI Agent落地场景的必读范例。",
-      "summary": "Decepticon 是一个专为红队演练设计的自主渗透测试智能体。它通过集成大语言模型（LLM）与自动化漏洞扫描引擎，实现了从侦察、漏洞发现到利用的闭环作业。系统架构采用模块化设计，支持自定义攻击载荷与策略编排，能够模拟真实黑客的决策逻辑，显著降低了复杂网络环境下的手动渗透成本。该项目适用于安全研究人员进行自动化红队测试、漏洞挖掘及安全防御体系的压力评估，是AI与网络安全交叉领域的代表性工具。",
+      "id": "x-trq212-5",
+      "title": "前 Anthropic Claude Code 核心开发者 Thariq 指出，目前 Twitch 直播平台热度最高的两个频道均在进行“Vibe Coding”",
+      "brief": "【为何关注】“Vibe Coding”作为一种强调直觉、快速迭代与 AI 深度协作的编程文化，正成为开发者社区的新潮流。关注此趋势有助于理解 AI 编程工具如何重塑软件开发的交付流程与社交属性。",
+      "summary": "前 Anthropic Claude Code 核心开发者 Thariq 指出，目前 Twitch 直播平台热度最高的两个频道均在进行“Vibe Coding”。这一现象反映了 AI 辅助编程已从单纯的工具使用，演变为一种极具观赏性和互动性的实时创作范式。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: BitterSecurity/Decepticon",
-      "sourceUrl": "https://github.com/BitterSecurity/Decepticon"
+      "sourceName": "Thariq (@trq212)",
+      "sourceUrl": "https://x.com/trq212/status/2133000468104413515"
     },
     {
-      "id": "gh-horizon-23",
-      "title": "Horizon: 基于 Rust 重构的 Minecraft 26.3 高性能游戏引擎",
-      "brief": "【为何关注】今日暴涨超 1200 Star，反映了社区对高性能游戏引擎重构的极高期待。对于关注 Rust 并发模型、高性能渲染及复杂系统架构的开发者而言，这是不可错过的工程范本。",
-      "summary": "Horizon 是一个旨在完全重构 Minecraft 26.3 版本的开源项目，核心目标是通过 Rust 语言的内存安全与零成本抽象特性，彻底解决原版 Java 架构在处理大规模渲染、多线程并发及内存管理时的性能瓶颈。项目采用了高度模块化的 ECS（实体组件系统）架构，显著降低了渲染延迟并提升了服务器的吞吐能力。该项目不仅是游戏开发领域的工程标杆，也为高性能实时渲染系统及大规模分布式状态同步提供了极具参考价值的开源实现。",
+      "id": "gh-horizon-22",
+      "title": "Horizon: 基于 Rust 重构的 Minecraft 26.3 游戏引擎",
+      "brief": "【为何关注】今日暴涨超千星，反映了社区对高性能游戏引擎重构的极高期待。对于关注 Rust 生态、高性能渲染及复杂系统架构的开发者而言，这是不可错过的工程实践标杆。",
+      "summary": "Horizon 是一个旨在用 Rust 语言彻底重构 Minecraft 26.3 的高性能开源项目。它通过利用 Rust 的内存安全特性与零成本抽象，解决了原版 Java 架构在处理大规模体素渲染与高并发逻辑时的性能瓶颈。项目核心架构采用了高度模块化的 ECS（实体组件系统）设计，显著降低了内存占用并提升了多线程处理效率。该项目不仅是游戏开发领域的性能标杆，也为需要处理复杂空间数据结构与实时渲染的开发者提供了极具价值的参考范式。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: horizon-rust/horizon",
       "sourceUrl": "https://github.com/horizon-rust/horizon"
     },
     {
-      "id": "x-steipete-14",
-      "title": "AI Builder Peter Steinberger 指出，Astra 模型通过原生支持音视频处理，彻底摆脱了传统转录或中间件的限制",
-      "brief": "【为何关注】该动态揭示了多模态模型从“转录依赖”向“原生感知”进化的行业趋势，对致力于开发实时交互应用、追求低延迟体验的开发者具有极高的参考价值。",
-      "summary": "AI Builder Peter Steinberger 指出，Astra 模型通过原生支持音视频处理，彻底摆脱了传统转录或中间件的限制。这一技术范式转换不仅显著提升了多模态交互的效率与成本优势，也标志着实时 AI 交互进入了新阶段。",
-      "category": "AI 投资与商业",
-      "sourceName": "Peter Steinberger (@steipete)",
-      "sourceUrl": "https://x.com/steipete/status/2132570587646365909"
-    },
-    {
-      "id": "gh-hermes-agent-24",
-      "title": "Hermes-Agent：具备持续进化能力的自适应智能体框架",
-      "brief": "【为何关注】今日激增 672 Star，反映了社区对“可进化智能体”的高度期待。其将模型能力与持续学习机制深度结合的思路，是当前 AI Agent 从实验走向生产环境的重要风向标。",
-      "summary": "Hermes-Agent 是 NousResearch 推出的前沿智能体框架，旨在解决传统 AI 智能体在长期任务中“能力停滞”的痛点。该项目采用模块化架构，通过闭环反馈机制实现智能体的自我迭代与知识沉淀。其核心亮点在于支持动态上下文管理与任务规划优化，使智能体能够随用户需求增长而不断进化。适用于需要复杂逻辑推理、长期记忆保持以及个性化定制的自动化工作流场景，是构建下一代“成长型”AI 助手的关键基础设施。",
+      "id": "x-joshwoodward-2",
+      "title": "Google AI 负责人 Josh Woodward 近期密集发布两项重磅更新：Gemini Decision 2 模型以极低成本实现多模态决策任务的“一...",
+      "brief": "【为何关注】Gemini Decision 2 极具性价比的决策能力为企业级自动化提供了新范式，而 Lyria 4 展示了 AI 从‘一次性生成’向‘精细化工作流’转型的趋势。对于开发者而言，这些工具大幅降低了构建复杂多模态应用和专业创意产品的门槛。",
+      "summary": "Google AI 负责人 Josh Woodward 近期密集发布两项重磅更新：Gemini Decision 2 模型以极低成本实现多模态决策任务的“一站式”处理，而 Lyria 4 则将音乐生成从简单的“生成式”升级为可深度编辑的“协作式”创作工具。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: NousResearch/hermes-agent",
-      "sourceUrl": "https://github.com/NousResearch/hermes-agent"
+      "sourceName": "Josh Woodward (@joshwoodward)",
+      "sourceUrl": "https://x.com/joshwoodward/status/2133035614996185445"
     },
     {
-      "id": "gh-free-claude-code-25",
-      "title": "free-claude-code：多引擎驱动的免费AI编程全平台接入方案",
-      "brief": "【为何关注】今日激增 651 Star，反映了开发者对“免费且高性能”AI 编程工具的极度渴求。该项目通过聚合式架构打破了单一模型的付费壁垒，是 AI 辅助开发提效的必选工具。",
-      "summary": "该项目通过集成 Claude Code、Codex、Antigravity 等多种 AI 编程引擎，构建了一个统一的免费 AI 开发环境。其核心架构利用多路复用技术（Multi-harness）整合了超过 13 亿免费 Token 资源，支持在终端、IDE、移动端及浏览器原生会话中无缝调用。项目不仅实现了语音交互支持，还通过多模型协同机制优化了开发体验，有效解决了开发者在主流 AI 编程工具中面临的成本门槛与平台限制问题，是目前开源领域极具竞争力的 AI 辅助编程聚合工具。",
+      "id": "gh-openpilot-24",
+      "title": "openpilot：赋能300+车型的开源自动驾驶操作系统",
+      "brief": "【为何关注】作为自动驾驶领域的开源标杆，openpilot 今日激增 314 Star，反映了端到端自动驾驶技术在开发者社区的持续热度，是 AI 从业者研究真实场景下感知与决策落地的必读项目。",
+      "summary": "openpilot 是一个专为机器人技术设计的开源操作系统，旨在通过软硬件解耦的方式，为市面上 300 多款主流车型提供高级驾驶辅助系统（ADAS）升级。其核心架构基于 Python 开发，通过实时传感器数据处理与深度学习模型，实现车道保持、自适应巡航及自动变道等功能。该项目不仅是自动驾驶领域的标杆，更通过开放的硬件接口与模块化软件栈，为开发者提供了一个低成本、高可靠性的自动驾驶研发与实验平台，是探索端到端自动驾驶技术的最佳实践库。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: Alishahryar1/free-claude-code",
-      "sourceUrl": "https://github.com/Alishahryar1/free-claude-code"
+      "sourceName": "GitHub: commaai/openpilot",
+      "sourceUrl": "https://github.com/commaai/openpilot"
     },
     {
-      "id": "x-rauchg-7",
-      "title": "Vercel CEO Guillermo Rauch 近期强调了品牌名称的正确发音与拼写，并宣布 Vercel 现已全面支持 @bot 智能体平台",
-      "brief": "【为何关注】此动态标志着 AI 智能体从“实验性交互”向“生产级基础设施”的重大跨越。对于开发者而言，关注 AI 智能体与云原生基础设施的深度集成，是构建下一代自动化商业应用的关键路径。",
-      "summary": "Vercel CEO Guillermo Rauch 近期强调了品牌名称的正确发音与拼写，并宣布 Vercel 现已全面支持 @bot 智能体平台。这一整合旨在赋能 AI 智能体团队，使其能够从零构建并规模化运营各类端到端在线业务。",
-      "category": "大模型与技术突破",
-      "sourceName": "Guillermo Rauch (@rauchg)",
-      "sourceUrl": "https://x.com/rauchg/status/2132663978543534086"
-    },
-    {
-      "id": "gh-plugins-26",
-      "title": "Cursor Plugins：官方插件规范与生态扩展核心库",
-      "brief": "【为何关注】今日激增近 600 Star，反映了开发者对构建 AI 编码生态的极高热情。对于希望通过 Cursor 提升研发效率或参与 AI IDE 生态建设的开发者而言，这是深入理解其插件架构与扩展机制的必读资源。",
-      "summary": "Cursor Plugins 是 AI 代码编辑器 Cursor 的官方插件开发规范与核心插件集合。该项目通过标准化的 API 定义，允许开发者为 Cursor 构建深度集成的 AI 辅助功能。其架构基于 TypeScript，旨在解决 AI 编码工具在特定语言、框架或工作流中缺乏定制化支持的痛点。通过该规范，开发者可以扩展 Cursor 的上下文感知能力、代码生成逻辑及交互界面，从而将 AI 的生产力从通用编码场景延伸至垂直开发领域，是构建下一代 AI 驱动开发环境的关键基础设施。",
+      "id": "gh-plugins-23",
+      "title": "OpenAI Plugins：构建大模型与外部世界的实时交互桥梁",
+      "brief": "【为何关注】作为 AI Agent 时代的基石，该项目今日激增 621 Star，反映了开发者对构建“模型+工具”生态的高度关注，是深入理解 AI 自动化工作流的必读范本。",
+      "summary": "OpenAI Plugins 是大模型生态的核心组件，旨在赋予 ChatGPT 实时获取外部数据、执行复杂计算及与第三方服务交互的能力。该项目通过标准化的 API 规范，允许开发者将私有数据或特定业务逻辑接入模型，从而打破了模型训练数据的时效性限制。其架构基于 OpenAPI 规范，支持自动化的插件发现与调用机制，是实现 AI Agent 从“对话生成”向“任务执行”跨越的关键基础设施，广泛适用于电商搜索、实时信息查询及自动化办公等场景。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: cursor/plugins",
-      "sourceUrl": "https://github.com/cursor/plugins"
+      "sourceName": "GitHub: openai/plugins",
+      "sourceUrl": "https://github.com/openai/plugins"
     },
     {
-      "id": "gh-shannon-27",
-      "title": "Shannon：基于AI驱动的Web应用与API自动化渗透测试平台",
-      "brief": "【为何关注】今日 Star 激增 489，反映了社区对 AI 自动化安全审计的迫切需求。其将 LLM 与渗透测试深度结合的思路，是当前安全自动化领域最具落地潜力的方向之一，值得开发者深入研究。",
-      "summary": "Shannon 是一款旨在重塑安全测试流程的 AI 渗透测试工具。它通过深度扫描源代码，精准识别潜在攻击路径，并自动执行模拟攻击以验证漏洞的真实性。该项目解决了传统安全扫描工具误报率高、人工渗透测试成本昂贵的痛点，实现了从代码分析到漏洞验证的闭环。其架构深度集成于开发生命周期（SDLC），能够有效在生产环境部署前拦截高危漏洞，是 DevSecOps 领域的重要技术突破。",
+      "id": "gh-knowledge-work-plugins-26",
+      "title": "Claude Cowork 插件库：赋能知识工作者的 AI 自动化生态",
+      "brief": "【为何关注】作为 Anthropic 官方生态的核心组件，该项目今日激增 181 Star，显示出开发者对 Claude Agent 生态的高度关注。它是深入研究 AI 代理架构与插件化设计的必读范例。",
+      "summary": "该项目是 Anthropic 官方推出的开源插件集合，旨在为 Claude Cowork 提供深度集成能力。其核心架构基于 Python 构建，通过标准化接口连接外部工具与 AI 模型，解决知识工作者在文档处理、数据分析及跨应用协作中的效率瓶颈。项目支持高度可扩展的插件机制，允许开发者快速接入自定义工作流，是构建企业级 AI 代理（Agent）生态的重要基石，极大地降低了 AI 辅助办公的开发门槛。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: KeygraphHQ/shannon",
-      "sourceUrl": "https://github.com/KeygraphHQ/shannon"
+      "sourceName": "GitHub: anthropics/knowledge-work-plugins",
+      "sourceUrl": "https://github.com/anthropics/knowledge-work-plugins"
     },
     {
-      "id": "x-garrytan-10",
-      "title": "YC 总裁 Garry Tan 正在通过其平台呼吁关注针对亚裔的暴力犯罪问题",
-      "brief": "【为何关注】作为硅谷最具影响力的孵化器掌门人，Garry Tan 展现了科技领袖在社会议题上的担当。此举提醒 AI 从业者，技术创新不仅要关注增长，更应关注技术所处的社会环境与人文关怀。",
-      "summary": "YC 总裁 Garry Tan 正在通过其平台呼吁关注针对亚裔的暴力犯罪问题。他邀请了法律专家及受害者家属，将于今晚在旧金山联邦俱乐部举办专题研讨会，探讨正义的实现与社区安全保障。",
-      "category": "AI 投资与商业",
-      "sourceName": "Garry Tan (@garrytan)",
-      "sourceUrl": "https://x.com/garrytan/status/2132569109779124531"
-    },
-    {
-      "id": "x-danshipper-15",
-      "title": "Every 创始人 Dan Shipper 近期密集输出 AI 行业洞察，涵盖对 OpenAI 新产品 Skydive 的深度测评，以及对 AI 如何重塑名...",
-      "brief": "【为何关注】Dan Shipper 擅长从商业与文化视角解构 AI 技术落地，其观点能帮助从业者跳出技术参数，思考 AI 对内容产业及信息生态的深层重构，极具启发性。",
-      "summary": "Every 创始人 Dan Shipper 近期密集输出 AI 行业洞察，涵盖对 OpenAI 新产品 Skydive 的深度测评，以及对 AI 如何重塑名人专栏代笔行业的犀利评论。他强调了 AI 在降低内容生产成本与提升效率方面的现实影响。",
-      "category": "AI 投资与商业",
-      "sourceName": "Dan Shipper (@danshipper)",
-      "sourceUrl": "https://x.com/danshipper/status/2132646244057034927"
-    },
-    {
-      "id": "podcast-19",
-      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your ...",
-      "brief": "【核心提炼】深度播客能听到创始人和研究者不公开在社交媒体深谈的思考框架与真实踩坑经验，极具启发性。",
-      "summary": "本期 Unsupervised Learning 聚焦「Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model」，嘉宾从一线实践角度深入剖析了行业趋势与技术落地中的反直觉观察。",
+      "id": "gh-passenger-25",
+      "title": "Passenger: 基于Avalonia构建的跨平台C#/.NET全能IDE",
+      "brief": "【为何关注】今日激增 521 Star 反映了社区对轻量级、AI 原生 .NET 开发工具的强烈渴望。其对 MCP 的原生支持使其成为 AI 辅助编程时代的潜力股，极具研究价值。",
+      "summary": "Passenger 是一款旨在挑战传统IDE生态的开源项目，采用 Avalonia UI 框架实现 Windows、macOS 和 Linux 的原生跨平台支持。其核心架构深度集成 Roslyn 编译器服务，提供高性能的代码编辑体验。项目内置了完整的调试器（支持热重载）、CPU与内存性能分析工具，以及针对 Avalonia 和 WPF 的深度 XAML 可视化支持。此外，Passenger 创新性地集成了 MCP（Model Context Protocol）服务器，为 AI 编码代理提供了标准化的上下文交互接口，是现代 .NET 开发与 AI 辅助编程结合的先锋尝试。",
       "category": "开源生产力工具",
-      "sourceUrl": "https://www.youtube.com/watch?v=dL4GstJ-s-Y"
-    },
-    {
-      "id": "x-swyx-1",
-      "title": "Swyx 回顾了 AI 计算机使用（Computer Use）技术在短短半年内的演进，指出其从最初被诟病“速度太慢”到如今已催生出全新的训练范式",
-      "brief": "【为何关注】AI 从业者应关注 Swyx 对 AI 代理（Agent）演进路径的敏锐观察。这提醒我们，技术瓶颈往往是新范式诞生的催化剂，评估模型能力时应超越单一指标，关注其在复杂任务中的差异化表现。",
-      "summary": "Swyx 回顾了 AI 计算机使用（Computer Use）技术在短短半年内的演进，指出其从最初被诟病“速度太慢”到如今已催生出全新的训练范式。他强调了技术迭代的复杂性，并指出不同模型在处理复杂任务时展现出的差异化优势。",
-      "category": "大模型与技术突破",
-      "sourceName": "Swyx (@swyx)",
-      "sourceUrl": "https://x.com/swyx/status/2132643502832169199"
-    },
-    {
-      "id": "x-GoogleLabs-6",
-      "title": "Google Labs 分享了 AI 工具 Pillowfort 与专业设计工作室 ustwo 的深度合作案例",
-      "brief": "【为何关注】该案例为 AI 工具的“产品化”提供了极佳参考，重点不在于技术堆砌，而在于如何通过深度集成解决实际生产痛点。对于致力于 AI 赋能创意产业的从业者，这展示了从实验性工具到专业工作流的落地路径。",
-      "summary": "Google Labs 分享了 AI 工具 Pillowfort 与专业设计工作室 ustwo 的深度合作案例。通过将 AI 自然融入游戏《Hoard》的开发流程，展示了生成式 AI 在实际生产环境中的落地潜力和工作流优化价值。",
-      "category": "开源生产力工具",
-      "sourceName": "Google Labs (@GoogleLabs)",
-      "sourceUrl": "https://x.com/GoogleLabs/status/2132556447838007673"
-    },
-    {
-      "id": "x-levie-9",
-      "title": "Box CEO Aaron Levie 深入探讨了 AI 时代企业护城河的重塑",
-      "brief": "【为何关注】此思考切中了 AI 时代企业竞争本质的转变。在软件开发与内容生产边际成本趋近于零的背景下，单纯依靠技术产出效率已不足以守住市场，AI 从业者与创业者亟需思考如何构建技术无法瞬间复制的“非数字护城河”。",
-      "summary": "Box CEO Aaron Levie 深入探讨了 AI 时代企业护城河的重塑。他指出，随着 AI 将软件、研究与设计等数字化产出的速度提升上百倍，单纯的“数字产出”将不再构成核心壁垒。长远来看，真正的竞争护城河将转向网络效应、客户信任、独家数据积累、合规与知识产权防线，以及无法被模型轻易捕获的深层客户反馈闭环等无法被 AI 快速提速的领域。",
-      "category": "AI 投资与商业",
-      "sourceName": "Aaron Levie (@levie)",
-      "sourceUrl": "https://x.com/levie/status/2132709049334734938"
-    },
-    {
-      "id": "x-zarazhangrui-12",
-      "title": "AI 开发者 Zara Zhang 近期发布了最新的技术实践成果，通过 YouTube 视频演示了其项目的构建过程",
-      "brief": "【为何关注】Zara Zhang 的内容兼具实操性与启发性，非常适合希望快速掌握 AI 应用构建流程的开发者。通过拆解其项目构建逻辑，从业者可以学习到如何将前沿技术转化为可落地的产品原型。",
-      "summary": "AI 开发者 Zara Zhang 近期发布了最新的技术实践成果，通过 YouTube 视频演示了其项目的构建过程。她同步分享了详细的步骤教程，为开发者提供了从构思到落地的完整参考路径。",
-      "category": "大模型与技术突破",
-      "sourceName": "Zara Zhang (@zarazhangrui)",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2132711133861847322"
-    },
-    {
-      "id": "x-alexalbert__-8",
-      "title": "Anthropic 研究员 Alex Albert 分享了对 AI 实时辅助技术的愿景，认为 AI 将像“钢铁侠”的贾维斯一样，通过视觉感知实时指导用户完成...",
-      "brief": "【为何关注】该推文揭示了多模态 AI 从“内容生成”向“实时物理世界交互”演进的趋势。对于从业者而言，这预示着具身智能与实时视觉推理将成为下一阶段应用开发的核心增长点。",
-      "summary": "Anthropic 研究员 Alex Albert 分享了对 AI 实时辅助技术的愿景，认为 AI 将像“钢铁侠”的贾维斯一样，通过视觉感知实时指导用户完成从硬件焊接、运动技巧到复杂工程的各项任务。这种多模态实时交互将成为未来学习与生产力的常态。",
-      "category": "大模型与技术突破",
-      "sourceName": "Alex Albert (@alexalbert__)",
-      "sourceUrl": "https://x.com/alexalbert__/status/2132636504531046574"
-    },
-    {
-      "id": "x-adityaag-16",
-      "title": "前 Dropbox CTO Aditya Agarwal 对苹果当前的软件生态表达了强烈质疑，认为其正面临 AI 范式转移的严峻挑战",
-      "brief": "【为何关注】作为资深工程领袖，Aditya 的观点揭示了传统巨头在 AI 转型期的“路径依赖”困境。对于从业者而言，这提醒我们应跳出对技术终局的过度预测，回归产品核心体验，在快速迭代中寻找确定性。",
-      "summary": "前 Dropbox CTO Aditya Agarwal 对苹果当前的软件生态表达了强烈质疑，认为其正面临 AI 范式转移的严峻挑战。同时，他呼吁行业减少对宏大叙事的过度焦虑，主张在不确定性中保持冷静，通过持续的实践来观察技术演进。",
-      "category": "大模型与技术突破",
-      "sourceName": "Aditya Agarwal (@adityaag)",
-      "sourceUrl": "https://x.com/adityaag/status/2132698868924170478"
+      "sourceName": "GitHub: Zaneris/passenger",
+      "sourceUrl": "https://github.com/Zaneris/passenger"
     },
     {
       "id": "x-mattturck-11",
-      "title": "知名投资人 Matt Turck 近期观察到，AI 已成为求职者在薪酬谈判中的“军师”，导致企业用工成本上升；同时，他也对 ClickHouse 等高增长企...",
-      "brief": "【为何关注】Matt Turck 的观察揭示了 AI 如何通过降低信息不对称来改变劳动力市场博弈，对 HR 科技及企业管理策略具有深刻启示。同时，他对 ClickHouse 的评价也为关注数据基础设施领域的从业者提供了行业风向标。",
-      "summary": "知名投资人 Matt Turck 近期观察到，AI 已成为求职者在薪酬谈判中的“军师”，导致企业用工成本上升；同时，他也对 ClickHouse 等高增长企业的持续扩张表示赞赏。这些动态反映了 AI 对劳动力市场博弈规则的重塑，以及对高成长性数据基础设施的持续看好。",
-      "category": "开源生产力工具",
+      "title": "知名投资人 Matt Turck 以幽默口吻精准定义了当前 AI 时代的“企业销售”困境",
+      "brief": "【为何关注】该推文深刻揭示了 AI 应用层初创公司面临的“模型商品化”生存危机。对于从业者而言，这提醒我们必须深耕垂直场景或提供深度工作流集成，否则极易被通用大模型的能力边界所覆盖。",
+      "summary": "知名投资人 Matt Turck 以幽默口吻精准定义了当前 AI 时代的“企业销售”困境。他指出，初创公司在面对大企业客户时，核心挑战在于证明自己的产品能提供 Anthropic 等通用大模型无法直接实现的差异化价值。",
+      "category": "AI 投资与商业",
       "sourceName": "Matt Turck (@mattturck)",
-      "sourceUrl": "https://x.com/mattturck/status/2132569245603045706"
+      "sourceUrl": "https://x.com/mattturck/status/2132889776088817790"
     },
     {
       "id": "x-petergyang-4",
-      "title": "Peter Yang 分享了其使用 AI 电脑操作工具（Computer Use）Skydive 实测《星际争霸 2》的体验",
-      "brief": "【为何关注】实时游戏如《星际争霸 2》是检验 AI Agent 高频交互与极速响应的最佳炼金场。Peter 的测试直观展示了原生多模态（音视频流）模型在 GUI 自动化与 Agent 操控领域的巨大潜力和当前短板（擅长宏观规划，欠缺精准微操），对关注 Computer Use 落地与视觉 Agent 开发的从业者极具参考价值。",
-      "summary": "Peter Yang 分享了其使用 AI 电脑操作工具（Computer Use）Skydive 实测《星际争霸 2》的体验。他指出 Skydive 擅长宏观运营但微操尚欠缺，目前能战胜中等难度电脑。同时他强调，OpenAI 与 Gemini 等具备原生视频和音频理解能力的多模态模型，是解锁低延迟、高流畅度 AI 电脑操作的关键。",
+      "title": "AI Builder Peter Yang 深度剖析了当前 AI 生成游戏（AI Game Slop）的通病，指出开发者过度追求视觉特效而忽视了核心玩法与成...",
+      "brief": "【为何关注】对于 AI 游戏开发从业者而言，这是一剂清醒剂。它提醒我们 AI 辅助编程虽能降低开发门槛，但无法替代游戏设计的核心逻辑；在追求视觉效果的同时，必须回归游戏性的本质。",
+      "summary": "AI Builder Peter Yang 深度剖析了当前 AI 生成游戏（AI Game Slop）的通病，指出开发者过度追求视觉特效而忽视了核心玩法与成长系统。他强调，无论使用何种工具进行“Vibe Coding”，游戏设计的本质仍在于构建循环机制与玩家反馈闭环。",
       "category": "开源生产力工具",
       "sourceName": "Peter Yang (@petergyang)",
-      "sourceUrl": "https://x.com/petergyang/status/2132709803478905193"
+      "sourceUrl": "https://x.com/petergyang/status/2132996647269605812"
     },
     {
-      "id": "x-thenanyu-5",
-      "title": "OpenAI Codex 团队成员 Nan Yu 分享了最新的代码生成与 AI 辅助开发工作流演示",
-      "brief": "【为何关注】Nan Yu 兼具顶级 SaaS 产品（Linear）的设计基因与 OpenAI 的前沿 AI 技术视野。他的分享代表了 Coding Agent 与现代化 DevTools 结合的最新探索方向，对关注 AI 编程助手与人机协同 UX 的开发者和产品经理极具启发。",
-      "summary": "OpenAI Codex 团队成员 Nan Yu 分享了最新的代码生成与 AI 辅助开发工作流演示。作为前 Linear 产品专家，他持续探索 AI Agent 时代下开发者工具的交互设计与智能化编程体验。",
+      "id": "x-steipete-14",
+      "title": "资深开发者 Peter Steinberger 近期展示了一项极具质感的 AI 应用交互演示",
+      "brief": "【为何关注】Peter Steinberger 作为前 PSPDFKit 创始人，其对 UI/UX 的严苛标准在 AI 时代依然具有极高的参考价值。关注他可以学习如何将复杂的 AI 模型能力封装进极其简洁、流畅的交互界面中。",
+      "summary": "资深开发者 Peter Steinberger 近期展示了一项极具质感的 AI 应用交互演示。该动态虽简短，但体现了其在 AI 产品化落地过程中对交互流畅度与用户体验的极致追求。",
+      "category": "大模型与技术突破",
+      "sourceName": "Peter Steinberger (@steipete)",
+      "sourceUrl": "https://x.com/steipete/status/2132972106111762749"
+    },
+    {
+      "id": "podcast-18",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "brief": "【核心提炼】如果你关注 AI Agent 的生产落地、评估体系（Eval）的进阶演变，或是想了解如何构建大规模 AI 基础设施，本期节目是必听的“Evals 301”指南。",
+      "summary": "本期节目聚焦于开源框架 Harbor 的演进及其背后的新公司 Manifest。Harbor 已成为 AI Agent 评估领域的“事实标准”，每周处理超过 600 万亿 token 和 4 亿美元的 token 支出，其核心价值在于为模型训练与 Agent 评估提供生产级的基础设施。核心 Takeaway：AI 评估已从简单的准确率测试进化为复杂的“Agentic Evals 301”阶段，即通过 Harbor Hub 管理强化学习环境与滚动更新。反直觉洞见在于，当前 AI 开发的瓶颈已不再是代码生成，而是对 Agent 行为的“可追溯性”与“上下文管理”。金句：“Manifest 的使命是将企业的挑战转化为 AI 可以解决并持续优化的‘爬坡’问题。”",
       "category": "开源生产力工具",
-      "sourceName": "Nan Yu (@thenanyu)",
-      "sourceUrl": "https://x.com/thenanyu/status/2132573016278401359"
+      "sourceUrl": "https://www.youtube.com/@LatentSpacePod"
+    },
+    {
+      "id": "x-GoogleLabs-6",
+      "title": "Google Labs 正式发布了音乐生成模型 Lyria 4，并将其集成至 Google Flow Music 平台",
+      "brief": "【为何关注】Lyria 4 代表了 Google 在生成式音频领域的最新迭代，其在音乐创作逻辑与音质表现上的演进，为 AI 辅助创作工具的落地提供了重要参考。对于关注多模态生成技术的从业者而言，这是观察 AI 如何重塑音乐生产流程的关键窗口。",
+      "summary": "Google Labs 正式发布了音乐生成模型 Lyria 4，并将其集成至 Google Flow Music 平台。该模型在音频生成质量与创作灵活性上实现了进一步提升，用户现已可直接体验。",
+      "category": "大模型与技术突破",
+      "sourceName": "Google Labs (@GoogleLabs)",
+      "sourceUrl": "https://x.com/GoogleLabs/status/2132900886397796709"
     },
     {
       "id": "x-nikunj-13",
-      "title": "FPV Ventures 合伙人 Nikunj Kothari 发文分享其收到了由 AriX 及其 Sky 团队打造的“魔法盒子”（Magic Box）硬件设备",
-      "brief": "【为何关注】顶尖风投合伙人对新兴 AI 硬件产品的关注与测评，预示着 AI 交互模式正在向端侧和专属硬件形态演进。关注此类新硬件设备的实际体验与市场反馈，对探索下一代 AI 软硬件结合的创业者和开发者具有借鉴意义。",
-      "summary": "FPV Ventures 合伙人 Nikunj Kothari 发文分享其收到了由 AriX 及其 Sky 团队打造的“魔法盒子”（Magic Box）硬件设备。他对此表达了极高的期待，并准备第一时间上手测评。该产品的正式交付标志着该团队在 AI 硬件创新上取得了实质性突破。",
+      "title": "FPV Ventures 合伙人 Nikunj Kothari 近期分享了对社交媒体影响力的思考，强调在 AI 行业应拒绝短期利益诱惑，坚持长期主义",
+      "brief": "【为何关注】在 AI 舆论场充斥着各种“付费推广”和“短期流量收割”的背景下，Nikunj 的观点为从业者敲响了警钟。对于 AI 创业者和投资人而言，建立长期的行业信任与个人品牌远比短期的曝光更具价值。",
+      "summary": "FPV Ventures 合伙人 Nikunj Kothari 近期分享了对社交媒体影响力的思考，强调在 AI 行业应拒绝短期利益诱惑，坚持长期主义。他认为个人声誉是职业生涯中最核心的资产，呼吁从业者关注“无限博弈”。",
       "category": "AI 投资与商业",
       "sourceName": "Nikunj Kothari (@nikunj)",
-      "sourceUrl": "https://x.com/nikunj/status/2132622765471719935"
+      "sourceUrl": "https://x.com/nikunj/status/2133047400021565891"
+    },
+    {
+      "id": "x-garrytan-10",
+      "title": "YC掌门人Garry Tan近期关注焦点多元，从AI视频分析工具的实用推荐，到对旧金山社会治理模式的尖锐批评",
+      "brief": "【为何关注】Garry Tan作为硅谷顶级孵化器YC的领袖，其动态不仅是技术风向标，更体现了科技精英对社会治理的深度介入。关注他可以帮助从业者理解技术如何与城市现实碰撞，以及如何从更宏观的视角审视AI应用场景的落地环境。",
+      "summary": "YC掌门人Garry Tan近期关注焦点多元，从AI视频分析工具的实用推荐，到对旧金山社会治理模式的尖锐批评。他通过社交媒体持续输出对技术前沿的敏锐嗅觉及对城市政策的深度思考。",
+      "category": "开源生产力工具",
+      "sourceName": "Garry Tan (@garrytan)",
+      "sourceUrl": "https://x.com/garrytan/status/2133080111771713882"
+    },
+    {
+      "id": "x-ryolu_-9",
+      "title": "Cursor 设计师 Ryo Lu 近期发布了一款个人开发的交互式动态屏保项目",
+      "brief": "【为何关注】Ryo Lu 作为顶级 AI 产品（Cursor）的设计师，其个人项目往往体现了对 UI/UX 极致的审美追求。该项目展示了如何将复杂渲染与轻量化交互结合，对追求产品质感的 AI 从业者具有极高的参考价值。",
+      "summary": "Cursor 设计师 Ryo Lu 近期发布了一款个人开发的交互式动态屏保项目。该作品通过精细的灯光渲染与动态交通元素，展示了其在产品美学与工程实现上的极高造诣。",
+      "category": "大模型与技术突破",
+      "sourceName": "Ryo Lu (@ryolu_)",
+      "sourceUrl": "https://x.com/ryolu_/status/2133033327535984686"
+    },
+    {
+      "id": "x-swyx-1",
+      "title": "AI 播客 Latent Space 主理人 Swyx 近期重点关注了 TerminalBench、Harbor 及 ManifestHQ 等新兴 AI 开...",
+      "brief": "【为何关注】Swyx 始终处于 AI 工程化实践的最前沿，其播客是捕捉 AI 开发工具链（DevTools）风向标的最佳窗口。关注这些项目有助于从业者洞察 AI 编程从“辅助生成”向“自主构建”演进的最新技术栈。",
+      "summary": "AI 播客 Latent Space 主理人 Swyx 近期重点关注了 TerminalBench、Harbor 及 ManifestHQ 等新兴 AI 开发工具。这些项目正共同推动 AI 辅助编程与开发工作流的深度进化。",
+      "category": "开源生产力工具",
+      "sourceName": "Swyx (@swyx)",
+      "sourceUrl": "https://x.com/swyx/status/2132969891343090109"
+    },
+    {
+      "id": "x-zarazhangrui-12",
+      "title": "AI 开发者 Zara Zhang 近期发布了其最新项目成果",
+      "brief": "【为何关注】Zara Zhang 是一位活跃的 AI Builder，其项目通常兼具实用性与技术深度。关注她的动态有助于了解独立开发者如何利用前沿 AI 工具快速构建并迭代产品，对寻求技术灵感的开发者具有参考价值。",
+      "summary": "AI 开发者 Zara Zhang 近期发布了其最新项目成果。该项目进一步完善了其在 AI 构建领域的探索，展示了她在技术落地与开源实践方面的持续投入。",
+      "category": "开源生产力工具",
+      "sourceName": "Zara Zhang (@zarazhangrui)",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2132875238157541643"
+    },
+    {
+      "id": "x-danshipper-15",
+      "title": "Every 首席执行官 Dan Shipper 近期频繁活跃，不仅做客 Greg Isenberg 播客深度探讨 AI 项目 Skydive，还发布了团队精...",
+      "brief": "【为何关注】Dan Shipper 的内容不仅关注 AI 技术本身，更侧重于 AI 产品化与叙事体验的结合，其团队在内容呈现上的审美与深度值得内容创作者借鉴。关注他可以获取 AI 行业前沿的深度思考及高质量的产品叙事范式。",
+      "summary": "Every 首席执行官 Dan Shipper 近期频繁活跃，不仅做客 Greg Isenberg 播客深度探讨 AI 项目 Skydive，还发布了团队精心打造的深度长文体验。他通过高质量的内容输出与行业对话，持续巩固其在 AI 前沿资讯领域的领先地位。",
+      "category": "大模型与技术突破",
+      "sourceName": "Dan Shipper (@danshipper)",
+      "sourceUrl": "https://x.com/danshipper/status/2133013637082304718"
+    },
+    {
+      "id": "x-levie-8",
+      "title": "Box CEO Aaron Levie 指出，当前 AI Agent 的生产力受限于为人类设计的传统软件架构",
+      "brief": "【为何关注】Levie 揭示了 AI 软件开发的下一个风口：从“AI 赋能人类”转向“AI 原生架构”。对于开发者而言，这意味着应跳出 UI/UX 的传统思维，思考如何构建能够支持高并发、高吞吐的 Agent-to-Agent 交互协议与工具链。",
+      "summary": "Box CEO Aaron Levie 指出，当前 AI Agent 的生产力受限于为人类设计的传统软件架构。未来，随着 Agent 成为软件的主要用户，能够实现大规模并行处理的“原生 Agent 工具”将重构各行各业，互联网与软件架构将迎来范式转移。",
+      "category": "开源生产力工具",
+      "sourceName": "Aaron Levie (@levie)",
+      "sourceUrl": "https://x.com/levie/status/2133084083085312409"
     }
   ]
 }
