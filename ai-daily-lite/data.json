@@ -3,126 +3,126 @@
   "items": [
     {
       "id": "x-thsottiaux-2",
-      "title": "OpenAI 开发者 Thibault Sottiaux 调侃称团队原本考虑“发布一些间谍软件”，但最终决定按原计划在太平洋时间下午 4 点推出一次重置（R...",
-      "brief": "【为何关注】关注 OpenAI 核心开发人员的实时动态有助于及时捕捉系统额度重置或服务更新的信号。同时，这也是观察顶级 AI 团队在应对高并发负荷时的发布节奏与沟通风格的一个有趣视角。",
-      "summary": "OpenAI 开发者 Thibault Sottiaux 调侃称团队原本考虑“发布一些间谍软件”，但最终决定按原计划在太平洋时间下午 4 点推出一次重置（Reset）。这通常意味着 ChatGPT 或 Codex 相关的服务使用额度重置或系统状态刷新。",
+      "title": "OpenAI 开发者 Thibault Sottiaux 以幽默口吻宣布产品更新计划",
+      "brief": "【为何关注】该推文展现了 OpenAI 工程师在产品迭代过程中的轻松文化与透明度。对于开发者而言，关注此类一线人员的动态，有助于捕捉产品发布节奏及团队内部的沟通风格。",
+      "summary": "OpenAI 开发者 Thibault Sottiaux 以幽默口吻宣布产品更新计划。团队放弃了“植入间谍软件”的玩笑式构想，确认将于太平洋标准时间下午 4 点前发布系统重置更新。",
       "category": "大模型与技术突破",
       "sourceName": "Thibault Sottiaux (@thsottiaux)",
       "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999"
     },
     {
-      "id": "gh-agent-reach-13",
-      "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the e...",
-      "brief": "【为何关注】基于 Python 构建，今日新增 +2,232 颗 Star 爆发增长，推荐关注其架构设计与开源实践。",
-      "summary": "开源项目「Panniantong/Agent-Reach」在 GitHub Trending 榜单引发广泛关注。项目主语言为 Python，今日激增 +2,232 Stars。核心定位：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: Panniantong/Agent-Reach",
-      "sourceUrl": "https://github.com/Panniantong/Agent-Reach"
-    },
-    {
-      "id": "x-trq212-5",
-      "title": "前 Anthropic (Claude Code) 核心成员、现 OpenAI 构建者 Thariq 分享了他的最新 AI 交互与开发工作流洞察",
-      "brief": "【为何关注】顶尖 AI 构建者展示了“随行语音构思 + AI 自动落地”的下一代生产力范式，为 AI 原生应用（如语音助手 Dot）的场景落地提供了绝佳参考。此外，浏览器端 iOS 运行时的成熟正在大幅降低移动端 AI 编程（Vibe Coding）的门槛，值得开发人员关注。",
-      "summary": "前 Anthropic (Claude Code) 核心成员、现 OpenAI 构建者 Thariq 分享了他的最新 AI 交互与开发工作流洞察。他展示了免安装 Xcode、直接在浏览器中运行 iOS 兼容运行时的前沿应用，并盛赞日本“氛围编码（Vibe Coding）”社区的惊人效率。同时，他透露了自己通过语音助手 Dot 边散步边构思想法、并在通话结束后由 AI 自动生成笔记与派生任务的高效创意实践。",
-      "category": "大模型与技术突破",
-      "sourceName": "Thariq (@trq212)",
-      "sourceUrl": "https://x.com/trq212/status/2137766204886409402"
-    },
-    {
-      "id": "gh-horizon-14",
-      "title": "Horizon: 基于AI驱动的智能新闻聚合与深度过滤系统",
-      "brief": "【为何关注】今日激增近2000颗星，反映了开发者对AI辅助信息处理的强烈需求。Horizon 将LLM与信息流处理结合的思路极具落地价值，是构建个人知识库与自动化情报系统的绝佳参考。",
-      "summary": "Horizon 是一款旨在解决信息过载问题的个人AI新闻雷达。它通过自动化流水线实时抓取多源资讯，利用大语言模型（LLM）对内容进行深度语义分析、去重与摘要提取，将碎片化的海量信息转化为高价值的知识信号。系统架构采用模块化设计，支持高度定制化的过滤规则，确保用户仅接收与个人兴趣高度相关的核心内容。该项目不仅适用于追求高效信息获取的知识工作者，也为开发者提供了一套可扩展的AI内容处理工作流模板。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: Thysrael/Horizon",
-      "sourceUrl": "https://github.com/Thysrael/Horizon"
-    },
-    {
-      "id": "gh-decepticon-15",
+      "id": "gh-decepticon-13",
       "title": "Decepticon: 基于AI驱动的红队自动化渗透测试智能体",
-      "brief": "【为何关注】今日激增 1,500+ Star，反映了社区对 AI 赋能网络安全自动化的极高关注。其将 Agent 架构与渗透测试深度结合的思路，是当前 AI 安全领域最具落地潜力的方向之一。",
-      "summary": "Decepticon 是一个旨在重塑红队测试流程的自主黑客智能体。它通过集成先进的 LLM 决策引擎，能够自动执行侦察、漏洞扫描、利用链构建及后渗透攻击。该项目架构核心在于将复杂的攻击逻辑拆解为可编排的 Agent 任务流，显著降低了手动渗透测试的门槛，并提升了漏洞发现的覆盖率。其适用场景涵盖企业安全基线评估、自动化红队演练以及安全研究人员的辅助工具，通过模拟真实攻击路径，帮助防御方在实战中快速识别并修复潜在的安全短板。",
+      "brief": "【为何关注】今日激增超2500星，反映了社区对“AI+安全”落地的高度关注。其自主决策能力代表了自动化渗透测试的演进方向，是安全从业者与AI开发者探索智能体应用的最佳范例。",
+      "summary": "Decepticon 是一个专为红队演练设计的自主黑客智能体，旨在通过自动化手段模拟真实攻击链。该项目基于 Python 构建，核心架构集成了先进的 LLM 推理引擎，能够自主执行侦察、漏洞扫描、利用及后渗透测试任务。它解决了传统手动渗透测试效率低、覆盖面窄的痛点，通过智能决策树实现对复杂网络环境的实时响应。适用于安全研究人员进行自动化漏洞挖掘、企业内部红队演练以及安全防御体系的压力测试，是 AI 与网络安全深度融合的典型实践。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: BitterSecurity/Decepticon",
       "sourceUrl": "https://github.com/BitterSecurity/Decepticon"
     },
     {
-      "id": "gh-agent-sprite-forge-16",
-      "title": "Agent-Sprite-Forge: 基于AI Agent的自动化2D游戏资产生成与构建引擎",
-      "brief": "【为何关注】今日暴涨近1500颗星，印证了AI Agent在垂直领域工作流重构的巨大潜力。对于关注生成式AI落地与游戏化交互的开发者而言，这是目前将大模型能力转化为可交互产品的最佳实践参考。",
-      "summary": "Agent-Sprite-Forge 是一款旨在降低游戏开发门槛的创新工具，它通过智能 Agent 将自然语言需求转化为完整的 2D 游戏资产。系统架构上，它集成了多模态生成模型，能够自动生成角色精灵图（Sprites）、动作序列、地图瓦片及逻辑脚本，并支持直接在浏览器中运行生成后的游戏。该项目解决了独立开发者在美术资源与原型构建上的高昂成本痛点，通过端到端的自动化流程，实现了从“创意构思”到“可玩原型”的极速闭环，是 AI 驱动游戏开发（AIGC for Games）领域的标杆级应用。",
+      "id": "gh-everything-14",
+      "title": "HeyPuter/everything：构建于浏览器端的全栈开源操作系统",
+      "brief": "【为何关注】今日暴涨 2380 Star，反映了开发者对“浏览器即操作系统”这一愿景的高度共鸣。对于 AI 从业者而言，该项目提供的 Web 运行环境是构建 AI Agent 交互界面与云端计算底座的极佳实验场，极具技术前瞻性。",
+      "summary": "Everything 是一个雄心勃勃的开源项目，旨在通过 JavaScript 在浏览器中从零重构整个软件生态。该项目不仅是一个桌面环境模拟器，更是一个完整的云端操作系统架构，集成了桌面管理、文件系统、应用运行环境及网络协议栈。它解决了传统软件部署的复杂性，通过 Web 技术实现了跨平台的无缝计算体验。其核心架构基于高性能的 Web 运行时，支持模块化应用开发，适用于构建云桌面、轻量级 Web 应用平台及去中心化的计算基础设施，是 Web 技术边界探索的典型代表。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: HeyPuter/everything",
+      "sourceUrl": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "id": "x-trq212-5",
+      "title": "前 Anthropic 工程师 Thariq 近期分享了对移动端开发与 AI 交互的深度思考",
+      "brief": "【为何关注】Thariq 的动态展示了 AI 辅助开发从桌面端向移动端迁移的潜力，特别是对“语音交互+移动办公”工作流的探索，为 AI 原生应用的交互设计提供了极佳的参考范式。",
+      "summary": "前 Anthropic 工程师 Thariq 近期分享了对移动端开发与 AI 交互的深度思考。他展示了无需 Xcode 即可在 iOS 上运行浏览器的开发方案，并分享了通过语音 AI “Dot” 进行移动办公的个人实践。",
+      "category": "大模型与技术突破",
+      "sourceName": "Thariq (@trq212)",
+      "sourceUrl": "https://x.com/trq212/status/2137766204886409402"
+    },
+    {
+      "id": "gh-agent-sprite-forge-15",
+      "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request int...",
+      "brief": "【为何关注】基于 Python 构建，今日新增 +2,028 颗 Star 爆发增长，推荐关注其架构设计与开源实践。",
+      "summary": "开源项目「0x0funky/agent-sprite-forge」在 GitHub Trending 榜单引发广泛关注。项目主语言为 Python，今日激增 +2,028 Stars。核心定位：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: 0x0funky/agent-sprite-forge",
       "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
-      "id": "gh-mineru-17",
-      "title": "opendatalab/MinerU: Transforms complex documents like PD...",
-      "brief": "【为何关注】基于 Python 构建，今日新增 +1,071 颗 Star 爆发增长，推荐关注其架构设计与开源实践。",
-      "summary": "开源项目「opendatalab/MinerU」在 GitHub Trending 榜单引发广泛关注。项目主语言为 Python，今日激增 +1,071 Stars。核心定位：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.。",
+      "id": "gh-agent-reach-16",
+      "title": "Agent-Reach: 赋予AI智能体全网实时感知能力的开源搜索工具",
+      "brief": "【为何关注】今日暴涨 1682 Star，反映了开发者对“低成本、高时效”AI 数据获取方案的迫切需求。该项目是构建自主智能体（Autonomous Agents）不可或缺的感知层组件，极具落地价值。",
+      "summary": "Agent-Reach 是一款旨在打破 AI 智能体信息孤岛的开源工具，通过统一的 CLI 接口，让 AI 能够实时抓取并解析 Twitter、Reddit、YouTube、GitHub、Bilibili 及小红书等主流平台内容。该项目核心架构基于高效的爬虫引擎与解析器，无需依赖昂贵的第三方 API 即可实现全网数据检索。它解决了 AI 智能体在处理实时热点、跨平台调研及多源信息整合时的痛点，极大降低了开发者的接入成本，是构建高时效性 AI 应用的理想基础设施。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: Panniantong/Agent-Reach",
+      "sourceUrl": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "id": "gh-agent-wechat-17",
+      "title": "Agent-WeChat: 基于Rust构建的开源微信客户端与AI智能体开发平台",
+      "brief": "【为何关注】今日激增近2000 Star，反映了开发者对微信生态自动化与AI化接入的强烈刚需。Rust的高性能与安全性使其成为构建此类复杂协议代理的理想选择，是AI从业者实现微信端智能体落地的首选工具。",
+      "summary": "Agent-WeChat（OpenClaw）是一款旨在打破微信生态封闭性的开源客户端，采用高性能Rust语言编写，支持桌面端、命令行（CLI）及API调用。该项目核心解决了微信在自动化办公、智能体接入及跨平台开发上的痛点。其架构设计不仅提供基础的即时通讯功能，更通过API接口将微信能力转化为可编程资产，为开发者构建AI Agent提供了底层支撑。无论是寻求轻量化客户端，还是希望将微信接入自动化工作流的开发者，都能在该项目中找到极高的扩展性与性能优势。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: thisnick/agent-wechat",
+      "sourceUrl": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "id": "gh-t3code-18",
+      "title": "t3code: 跨设备远程操控 Claude Code 与 AI 编程代理的利器",
+      "brief": "【为何关注】今日激增 1400+ Star 反映了开发者对“移动端 AI 编程”的强烈刚需。t3code 成功填补了 AI 代理与移动设备间的交互真空，是 AI 辅助开发工作流向多终端演进的重要里程碑。",
+      "summary": "t3code 是一款旨在打破 AI 编程工具（如 Claude Code、Codex）物理限制的终端控制层。它通过构建轻量级代理架构，允许开发者从任何电脑、平板甚至手机远程连接并操控本地运行的 AI 编程环境。该项目解决了开发者在移动办公或多设备切换时，无法顺畅调用本地 AI 上下文的痛点。其架构高度模块化，支持无缝集成主流 CLI 工具，通过加密隧道确保远程指令的安全性，为 AI 辅助编程提供了极佳的移动端扩展方案。",
+      "category": "开源生产力工具",
+      "sourceName": "GitHub: pingdotgg/t3code",
+      "sourceUrl": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "id": "gh-mineru-20",
+      "title": "MinerU: 将复杂文档高效转化为大模型可用的结构化数据",
+      "brief": "【为何关注】今日激增超千星，反映了开发者对高质量 RAG 数据处理的迫切需求。MinerU 解决了文档解析这一“脏活累活”，是 AI 工程师提升模型推理效果的必备基础设施。",
+      "summary": "MinerU 是一款专为大模型（LLM）数据预处理设计的开源工具，旨在解决 PDF、Office 等复杂文档在解析过程中的排版错乱、公式丢失及表格识别难题。其核心架构通过深度学习模型实现文档布局分析、多模态内容提取与语义还原，最终输出高质量的 Markdown 或 JSON 格式。该项目不仅支持多语言与复杂图表解析，还提供了端到端的流水线，极大降低了 RAG（检索增强生成）与 Agent 应用在数据清洗阶段的工程门槛，是构建高质量垂直领域知识库的利器。",
       "category": "开源生产力工具",
       "sourceName": "GitHub: opendatalab/MinerU",
       "sourceUrl": "https://github.com/opendatalab/MinerU"
     },
     {
-      "id": "gh-openui-20",
-      "title": "OpenUI: 基于生成式 AI 的 UI 组件标准化构建与渲染引擎",
-      "brief": "【为何关注】今日激增 713 Star，反映了社区对 AI 驱动前端工程化的迫切需求。它是连接 LLM 与 UI 渲染层的关键基础设施，是 AI 开发者构建“生成式应用”的必备工具。",
-      "summary": "OpenUI 旨在定义生成式 UI 的开放标准，解决大模型在前端开发中输出代码不统一、难以直接渲染的痛点。其核心架构通过一套标准化的描述语言，将 LLM 生成的 UI 意图转化为可执行的组件代码，并支持在多种前端框架中无缝渲染。该项目通过提供从 Prompt 到 UI 的全链路工具链，极大降低了自然语言构建复杂交互界面的门槛，特别适用于快速原型设计、低代码平台构建以及 AI 原生应用的界面自动化开发场景。",
+      "id": "gh-horizon-19",
+      "title": "Horizon: 基于AI驱动的个性化智能新闻聚合与深度过滤系统",
+      "brief": "【为何关注】今日激增 1,223 Star 反映了开发者对 AI 辅助信息处理的强烈需求。其将 LLM 深度集成于内容消费链路的实践，是构建个人化智能代理的极佳范例，值得关注。",
+      "summary": "Horizon 是一款旨在解决信息过载问题的 AI 新闻雷达。它通过自动化流水线抓取多源信息，利用大语言模型（LLM）对内容进行深度语义分析、摘要提取与去重，从而剔除冗余噪音，仅向用户推送高价值信号。系统架构采用模块化设计，支持高度定制化的订阅源管理，能够根据用户偏好动态调整过滤权重。该项目不仅适用于追求高效信息获取的知识工作者，也为开发者提供了一套可落地的 AI 内容处理工作流参考方案。",
       "category": "开源生产力工具",
-      "sourceName": "GitHub: thesysdev/openui",
-      "sourceUrl": "https://github.com/thesysdev/openui"
-    },
-    {
-      "id": "gh-reverse-api-engineer-18",
-      "title": "Reverse-API-Engineer：将任意网页一键逆向为类型安全的API客户端",
-      "brief": "【为何关注】今日激增 843 Star，反映了开发者对“AI 驱动自动化逆向”的强烈需求。它将繁琐的抓包与接口封装流程自动化，是 AI 辅助开发提效的标杆级工具，极具研究价值。",
-      "summary": "该项目旨在解决开发者在对接无公开API网页时的痛点。通过深度集成 Claude Code、Cursor 等主流 AI 开发工具，它能够自动分析网页的网络请求与数据结构，将其逆向工程为具备强类型定义的 API 客户端。其核心架构基于 Python，利用自动化解析引擎捕捉前端交互逻辑，将复杂的 DOM 操作与异步请求封装为简洁的函数调用。该工具极大地降低了数据抓取与自动化测试的开发门槛，是 AI 辅助编程生态中实现“网页即接口”的关键组件，适用于快速构建数据采集器或自动化集成脚本。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: kalil0321/reverse-api-engineer",
-      "sourceUrl": "https://github.com/kalil0321/reverse-api-engineer"
-    },
-    {
-      "id": "gh-linkedin-skills-19",
-      "title": "LinkedIn-skills: 基于 Claude 的终端 LinkedIn 自动化内容引擎",
-      "brief": "【为何关注】今日暴增 910 Star，反映了开发者对“AI 驱动个人品牌”的高度需求。该项目将复杂的运营逻辑代码化，是 AI Agent 在社交媒体自动化领域的极佳实践案例。",
-      "summary": "该项目通过 12 个定制化的 Claude Code 与 Codex 技能，将 LinkedIn 的内容创作、互动与运营流程集成至终端环境。它不仅能生成具备“人类质感”的博文与评论，还能深度分析信息流并制定发布节奏。架构上利用 AI Agent 的自动化能力，将枯燥的社交媒体运营转化为工程化任务，极大降低了个人品牌建设的门槛，是内容创作者与开发者实现社交自动化的高效工具。",
-      "category": "开源生产力工具",
-      "sourceName": "GitHub: sergebulaev/linkedin-skills",
-      "sourceUrl": "https://github.com/sergebulaev/linkedin-skills"
+      "sourceName": "GitHub: Thysrael/Horizon",
+      "sourceUrl": "https://github.com/Thysrael/Horizon"
     },
     {
       "id": "x-amasad-6",
       "title": "Replit CEO Amjad Masad 犀利抨击了当前科技巨头在 AI 时代的商业模式转变",
-      "brief": "【为何关注】Amjad Masad 揭示了 AI 时代产品定价与隐私边界的深刻矛盾。对于 AI 从业者而言，这引发了关于“用户数据主权”与“付费服务价值”的深层思考，提醒我们在构建产品时需警惕过度商业化对用户信任的侵蚀。",
-      "summary": "Replit CEO Amjad Masad 犀利抨击了当前科技巨头在 AI 时代的商业模式转变。他指出，新一代巨头不仅在收集用户数据，还要求用户为这种被监控的服务付费，这种“双重剥削”模式是对用户尊严的挑战。",
+      "brief": "【为何关注】Amjad 的观点揭示了 AI 时代 SaaS 商业模式的潜在道德危机，提醒从业者在构建产品时需思考隐私与付费价值之间的平衡。对于关注 AI 伦理与用户主权的技术决策者而言，这是一个关于产品价值主张的深刻警示。",
+      "summary": "Replit CEO Amjad Masad 犀利抨击了当前科技巨头在 AI 时代的商业模式转变。他指出，新一代巨头不仅在收集用户数据，还要求用户为这种被监控的服务付费，这标志着互联网价值交换逻辑的恶化。",
       "category": "AI 投资与商业",
       "sourceName": "Amjad Masad (@amasad)",
       "sourceUrl": "https://x.com/amasad/status/2137584473013453165"
     },
     {
       "id": "x-rauchg-7",
-      "title": "Vercel CEO Guillermo Rauch 在年终之际发起了关于 2026 年度最佳产品交付的讨论，并展示了 Vercel 在自动化路由技术上的最...",
-      "brief": "【为何关注】Rauch 作为前端工程化领域的领军人物，其对“交付（Ship）”的执着是 AI 应用开发者提升产品迭代速度的标杆。关注其自动化路由的进展，有助于理解如何通过基础设施优化来降低 AI 应用的部署与交互门槛。",
-      "summary": "Vercel CEO Guillermo Rauch 在年终之际发起了关于 2026 年度最佳产品交付的讨论，并展示了 Vercel 在自动化路由技术上的最新突破。这些动态体现了其对工程效率与产品交付体验的持续关注。",
+      "title": "Vercel CEO Guillermo Rauch 在年终之际发起了对 2026 年度最佳产品交付的征集，并展示了 Vercel 在自动化路由技术上的最新突破",
+      "brief": "【为何关注】Rauch 作为前端工程化领域的风向标，其对“自动化路由”的强调暗示了 AI 辅助开发正从代码生成转向更深层的架构优化。关注此类动态有助于从业者把握 AI 时代 Web 基础设施的演进方向，即如何通过智能化手段降低复杂系统的维护成本。",
+      "summary": "Vercel CEO Guillermo Rauch 在年终之际发起了对 2026 年度最佳产品交付的征集，并展示了 Vercel 在自动化路由技术上的最新突破。这些动态体现了其对工程效率与开发者体验的持续关注，标志着 AI 驱动的 Web 开发进入了更具实效性的落地阶段。",
       "category": "AI 投资与商业",
       "sourceName": "Guillermo Rauch (@rauchg)",
       "sourceUrl": "https://x.com/rauchg/status/2137739150040383817"
     },
     {
       "id": "x-petergyang-3",
-      "title": "Peter Yang 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Peter Yang 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Peter Yang 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
-      "category": "大模型与技术突破",
+      "title": "AI Builder Peter Yang 近期分享了对 Anthropic 产品决策的深度反思，强调开发者信任与品牌谦逊的重要性",
+      "brief": "【为何关注】Peter Yang 的观点精准捕捉了当前 AI 开发者生态的痛点，即大模型厂商在追求产品迭代时常忽视开发者体验。其关于 IP 开放的思考为 AI 创业者在同质化竞争中如何构建品牌护城河提供了极具价值的视角。",
+      "summary": "AI Builder Peter Yang 近期分享了对 Anthropic 产品决策的深度反思，强调开发者信任与品牌谦逊的重要性。同时，他通过熊本熊的成功案例，探讨了在 AI 时代 IP 开放与品牌传播的新策略。",
+      "category": "AI 投资与商业",
       "sourceName": "Peter Yang (@petergyang)",
       "sourceUrl": "https://x.com/petergyang/status/2137745702688370805"
     },
     {
       "id": "x-swyx-1",
-      "title": "Swyx 近期关注了游戏设计的协作性，并对 Anthropic 在 2025 年至 2026 年间的品牌与市场风向转变进行了深度点评",
-      "brief": "【为何关注】Swyx 对 AI 头部企业的舆论演变有着敏锐的洞察，其观点能帮助从业者理解 AI 商业叙事与市场情绪的复杂互动。同时，他对于游戏与协作机制的关注，也为 AI 应用场景的探索提供了跨界视角。",
-      "summary": "Swyx 近期关注了游戏设计的协作性，并对 Anthropic 在 2025 年至 2026 年间的品牌与市场风向转变进行了深度点评。他认为 Anthropic 的舆论波动具有典型的商业研究价值，同时也强调了对当前市场过度反应的审慎态度。",
+      "title": "Swyx 近期关注了游戏设计中的协作机制，并对 Anthropic 在 2025 年至 2026 年间的品牌与舆论风向转变进行了深度点评",
+      "brief": "【为何关注】Swyx 作为 AI 领域的敏锐观察者，其观点能帮助从业者从“技术视角”跳脱出来，审视 AI 头部公司在公众认知管理与企业战略上的得失。对于关注 AI 商业化路径及品牌叙事构建的从业者，这些观察具有极高的参考价值。",
+      "summary": "Swyx 近期关注了游戏设计中的协作机制，并对 Anthropic 在 2025 年至 2026 年间的品牌与舆论风向转变进行了深度点评。他认为这种企业文化与公众认知的剧烈波动，未来极具商业研究价值。",
       "category": "AI 投资与商业",
       "sourceName": "Swyx (@swyx)",
       "sourceUrl": "https://x.com/swyx/status/2137778896179495277"
@@ -130,53 +130,53 @@
     {
       "id": "podcast-12",
       "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
-      "brief": "【核心提炼】如果你对AI是否能产生真正的原创性思维感到好奇，或者想了解“开放式系统（Open-endedness）”如何定义未来AI的进化路径，这期播客是必听之作。它从哲学与计算机科学的双重维度，深刻剖析了为何“模仿”永远无法等同于“伟大”。",
-      "summary": "本期播客探讨了AI是否具备真正的“发明”能力。核心Takeaway：真正的创造力并非对过往知识的整合，而是对既有范式的背离。Kenneth Stanley指出，当前的LLM本质上是“经验极其丰富但深受教条束缚的老人”，它们越是学习人类的杰作，越是在强化对过去的模仿。反直觉洞见在于，AI在数学领域（如黎曼猜想）的突破并不等同于人类意义上的“发明”，因为真正的创造力需要一种“永不关机”的开放式系统，通过不断发散而非收敛来产生新奇性。金句：“创造力关乎背离过去，而非对历史的复刻。”",
+      "brief": "【核心提炼】如果你对AI的本质局限性感到好奇，或者想从《为什么伟大不能被计划》的作者视角重新审视AI的创新潜力，这期播客是必听之作。它不仅挑战了当前大模型“万能论”的叙事，更指明了AI通往真正原创性发明的技术路径。",
+      "summary": "本期播客邀请了OpenAI前研究员Kenneth Stanley，探讨AI是否具备真正的“发明”能力。核心Takeaway：真正的创造力并非对过往知识的整合，而是对既有范式的背离。反直觉洞见在于，Stanley认为当前的LLM本质上是“过度经验者”，它们被海量历史数据淹没，反而陷入了教条主义的陷阱，这种对过去的模仿恰恰是创造力的反面。他提出，AI若要实现真正的发明，必须转向“开放式系统”（Open-endedness），即追求一种能随时间推移变得愈发有趣的、永不停止的演化过程。精彩金句：“创造力关乎如何背离过去，而非仅仅是重组过去。”",
       "category": "论文前沿",
       "sourceUrl": "https://www.youtube.com/@DataDrivenNYC/videos"
     },
     {
       "id": "x-nikunj-10",
       "title": "FPV Ventures 合伙人 Nikunj Kothari 近期分享了他在拉纳克普尔（Ranakpur）的行程动态",
-      "brief": "【为何关注】Nikunj Kothari 作为 FPV Ventures 的合伙人，其投资组合涵盖了多个 AI 基础设施与应用领域。关注其动态有助于了解顶级 AI 投资人的行业视角及生活哲学，从而更全面地洞察投资人的决策背景。",
-      "summary": "FPV Ventures 合伙人 Nikunj Kothari 近期分享了他在拉纳克普尔（Ranakpur）的行程动态。作为深耕 AI 早期投资的资深人士，他此次通过社交媒体展示了工作之余的个人生活侧面。",
+      "brief": "【为何关注】Nikunj Kothari 作为 FPV Ventures 的核心投资人，其投资视角对 AI 创业者具有极高参考价值。关注其动态有助于了解顶级投资人的行业触觉与生活哲学，从而在 AI 赛道中保持敏锐的洞察力。",
+      "summary": "FPV Ventures 合伙人 Nikunj Kothari 近期分享了他在拉纳克普尔（Ranakpur）的行程动态。作为深耕 AI 早期投资的资深人士，他通过社交媒体记录了工作之余的个人生活瞬间。",
       "category": "AI 投资与商业",
       "sourceName": "Nikunj Kothari (@nikunj)",
       "sourceUrl": "https://x.com/nikunj/status/2137720917497397300"
     },
     {
       "id": "x-thenanyu-4",
-      "title": "前 OpenAI Codex 核心成员 Nan Yu 近期分享了其 AI 工具 Skydive 的最新进展，强调了 AI 在处理繁琐行政任务及提供直率反馈方...",
-      "brief": "【为何关注】Nan Yu 作为前 Linear 和 OpenAI 的资深开发者，其对 AI 交互逻辑的探索极具参考价值。他强调的“AI 代理执行力”与“交互对齐感”是当前 Agent 开发的核心痛点，值得关注其产品如何将繁琐工作自动化并提升用户信任度。",
-      "summary": "前 OpenAI Codex 核心成员 Nan Yu 近期分享了其 AI 工具 Skydive 的最新进展，强调了 AI 在处理繁琐行政任务及提供直率反馈方面的潜力。他通过一系列推文预告了即将发布的新功能，展现了 AI 代理在提升个人生产力与交互深度上的新方向。",
+      "title": "前 OpenAI Codex 核心成员 Nan Yu 近期分享了其 AI 工具 Skydive 的最新进展，该产品旨在通过自动化处理繁琐的电脑行政任务来解决...",
+      "brief": "【为何关注】Nan Yu 作为前 Linear 和 OpenAI 的资深开发者，其产品哲学强调 AI 的“执行力”与“交互真实感”。关注他不仅能洞察 AI Agent 在工作流自动化中的落地实践，还能启发开发者思考如何通过更具人格化的对齐方式提升用户信任度。",
+      "summary": "前 OpenAI Codex 核心成员 Nan Yu 近期分享了其 AI 工具 Skydive 的最新进展，该产品旨在通过自动化处理繁琐的电脑行政任务来解决拖延症。他同时表达了对 AI 交互中“坦诚反馈”式对齐体验的偏好，并预告了即将发布的新项目。",
       "category": "开源生产力工具",
       "sourceName": "Nan Yu (@thenanyu)",
       "sourceUrl": "https://x.com/thenanyu/status/2137770912275718454"
     },
     {
       "id": "x-danshipper-11",
-      "title": "Dan Shipper 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Dan Shipper 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Dan Shipper 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
+      "title": "Every CEO Dan Shipper 近期通过一系列推文表达了对 AI 时代“文字工作者”价值回归的肯定",
+      "brief": "【为何关注】Dan Shipper 作为 AI 媒体领域的领军人物，其观点反映了创作者经济在 AI 浪潮下的范式转移。对于从业者而言，这提示了在 AI 生成内容泛滥的背景下，独特的叙事风格与深度洞察力将成为稀缺的护城河。",
+      "summary": "Every CEO Dan Shipper 近期通过一系列推文表达了对 AI 时代“文字工作者”价值回归的肯定。他强调了在 AI 辅助下，高质量内容创作与深度思考能力正成为核心竞争力，并以此调侃了技术与人文叙事之间的博弈。",
       "category": "大模型与技术突破",
       "sourceName": "Dan Shipper (@danshipper)",
       "sourceUrl": "https://x.com/danshipper/status/2137616800422740102"
     },
     {
       "id": "x-levie-8",
-      "title": "Box CEO Aaron Levie 指出，AI 已彻底颠覆软件开发范式：编写代码不再是瓶颈，产品规划与交付速度成为核心挑战",
-      "brief": "【为何关注】Levie 深刻揭示了 AI 时代软件工程的“范式转移”：生产力过剩带来的不是轻松，而是对产品定义与交付质量的更高要求。对于 AI 从业者而言，这不仅是技术栈的升级，更是对组织敏捷性与产品决策能力的重新审视。",
-      "summary": "Box CEO Aaron Levie 指出，AI 已彻底颠覆软件开发范式：编写代码不再是瓶颈，产品规划与交付速度成为核心挑战。企业需重构产品管理、测试及安全架构，以适应“智能体速度”的软件交付节奏。",
+      "title": "Box CEO Aaron Levie 指出，AI 正在彻底颠覆软件开发范式：编写代码已不再是瓶颈，产品规划、交付与安全合规成为新的核心挑战",
+      "brief": "【为何关注】Levie 深刻洞察了 AI 时代软件工程的“供需倒置”现象，对 AI 从业者而言，这不仅是技术栈的升级，更是组织架构与产品交付逻辑的重构。它提醒我们，未来的核心竞争力将从“写代码”转移到“定义问题”与“构建高吞吐量的交付流水线”上。",
+      "summary": "Box CEO Aaron Levie 指出，AI 正在彻底颠覆软件开发范式：编写代码已不再是瓶颈，产品规划、交付与安全合规成为新的核心挑战。企业必须重构研发流程，以匹配 AI Agent 的交付速度，否则将被时代淘汰。",
       "category": "AI 投资与商业",
       "sourceName": "Aaron Levie (@levie)",
       "sourceUrl": "https://x.com/levie/status/2137792466636152922"
     },
     {
       "id": "x-zarazhangrui-9",
-      "title": "Zara Zhang 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考",
-      "brief": "【为何关注】作为 Zara Zhang 的一手动态，展示了一线 Builder 的最新思考与产品探索，具备较高的行业参考价值。",
-      "summary": "Zara Zhang 近期分享了关于技术与产品的最新动态，重点涉及技术路线、产品进展与一线实践思考。",
-      "category": "大模型与技术突破",
+      "title": "AI Builder Zara Zhang 近期展示了如何利用 Pomelo 工具快速完成网站重构，并分享了开发者 Catherine 制作的“2026 年...",
+      "brief": "【为何关注】该案例展示了现代 AI 开发工具如何赋能个人开发者，通过极简的交互设计实现高传播度的社交媒体爆款。对于寻求快速验证产品想法或提升用户参与度的开发者，Pomelo 的工作流极具参考价值。",
+      "summary": "AI Builder Zara Zhang 近期展示了如何利用 Pomelo 工具快速完成网站重构，并分享了开发者 Catherine 制作的“2026 年度总结小票”生成器。该项目凭借极具创意的视觉呈现，在 Instagram 上获得了 18 万次观看，展现了低代码工具在打造病毒式传播产品中的高效能。",
+      "category": "开源生产力工具",
       "sourceName": "Zara Zhang (@zarazhangrui)",
       "sourceUrl": "https://x.com/zarazhangrui/status/2137782499719963108"
     }
